@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LINE 禮物新客/1元日報</title>
+<meta name="description" content="LINE 禮物新客活動：1 元體驗商品剩餘庫存、新客優惠券剩餘張數、適用商品與人氣排行，每 15 分鐘自動更新。">
+<style>
+  :root{--green:#06C755;--pink:#E91E63;--ink:#1a1a1a;--muted:#666;--line:#e5e5e5;--bg:#f6f7f6;--card:#fff;--red:#d32f2f}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI","Microsoft JhengHei",sans-serif;background:var(--bg);color:var(--ink)}
+  .wrap{max-width:720px;margin:0 auto;padding:16px 14px 40px}
+  header{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:14px}
+  h1{font-size:22px;margin:0 0 6px}
+  .sub{color:var(--muted);font-size:13px;line-height:1.6}
+  .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:12px}
+  button,.btn{background:var(--green);color:#fff;border:0;border-radius:999px;padding:10px 18px;font-size:15px;font-weight:600;cursor:pointer;text-decoration:none;display:inline-block}
+  button:disabled{opacity:.55;cursor:wait}
+  .btn.ghost{background:#fff;color:var(--green);border:1.5px solid var(--green)}
+  section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:14px}
+  h2{font-size:17px;margin:0 0 12px}
+  .card{display:flex;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+  .card:first-of-type{border-top:0;padding-top:2px}
+  .card img{width:72px;height:72px;object-fit:cover;border-radius:10px;background:#eee;flex:none}
+  .name{font-weight:600;line-height:1.45}
+  .brand{color:var(--muted);font-size:12px}
+  .price{margin-top:2px}
+  .price b{color:var(--green);font-size:17px}
+  .orig{color:var(--muted);text-decoration:line-through;font-size:13px;margin-left:6px}
+  .stock{color:var(--pink);font-weight:800;font-size:20px}
+  .stock small{font-size:12px;color:var(--muted);font-weight:400}
+  .soldout{color:var(--red);font-weight:700}
+  .meta{color:var(--muted);font-size:12.5px;line-height:1.6;margin-top:2px}
+  .links{margin-top:6px}
+  .links a{color:var(--green);font-weight:600;text-decoration:none;font-size:13.5px}
+  .coupon-num{font-size:26px;font-weight:800;color:var(--pink)}
+  ol.pop{margin:0;padding-left:22px;line-height:2}
+  ol.pop a{color:var(--ink);text-decoration:none}
+  .err{color:var(--red)}
+  footer{color:var(--muted);font-size:12.5px;line-height:1.7;text-align:center}
+  .badge{display:inline-block;background:#e8f8ee;color:#067a37;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:600}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>LINE 禮物新客/1元日報</h1>
+    <div class="sub">1 元體驗商品剩餘庫存・新客優惠券剩餘張數・適用商品・人氣排行<br>
+    資料時間：<span id="checkedAt">載入中…</span>（Asia/Taipei）<span class="badge">每 15 分鐘自動更新</span></div>
+    <div class="row">
+      <button id="refreshBtn" type="button">更新</button>
+      <a class="btn ghost" href="https://giftshop-tw.line.me/promotion/new-buyer" target="_blank" rel="noopener">開啟 LINE 禮物活動頁</a>
+    </div>
+    <div class="sub" id="status" style="margin-top:8px"></div>
+  </header>
+
+  <section>
+    <h2>1 元體驗商品</h2>
+    <div id="dollar"><p class="sub">載入中…</p></div>
+  </section>
+
+  <section>
+    <h2>新客優惠券</h2>
+    <div id="coupon"><p class="sub">載入中…</p></div>
+  </section>
+
+  <section>
+    <h2>優惠券適用商品</h2>
+    <div id="couponProducts"><p class="sub">載入中…</p></div>
+  </section>
+
+  <section>
+    <h2>人氣排行前 5</h2>
+    <div id="popular"><p class="sub">載入中…</p></div>
+  </section>
+
+  <footer>
+    資料來源：LINE 禮物公開活動頁與商品頁，活動檔期、資格與庫存以官方頁面為準。<br>
+    本頁為非官方整理，數字為抓取當下之公開資料，商品頁庫存可能即時變動。
+  </footer>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt = n => (typeof n === "number" ? n.toLocaleString("zh-TW") : "—");
+
+function stockHtml(it){
+  if (it.error) return `<span class="err">庫存查詢失敗</span>`;
+  if (typeof it.stock !== "number") return `<span class="meta">庫存不明</span>`;
+  let h = `<span class="stock">${fmt(it.stock)} <small>份</small></span>`;
+  if (it.total) h += ` <span class="meta">限量 ${fmt(it.total)}，已售約 ${fmt(it.sold)}</span>`;
+  if (it.stock === 0 || it.status === "OUTOFSTOCK") h += ` <span class="soldout">已售完</span>`;
+  return h;
+}
+
+function productCard(it){
+  return `<div class="card">
+    ${it.image ? `<img src="${esc(it.image)}" alt="" loading="lazy">` : ""}
+    <div>
+      <div class="brand">${esc(it.brand || "")}</div>
+      <div class="name">${esc(it.name || "")}</div>
+      <div class="price"><b>${esc(it.display_price || ("$" + (it.discount_price ?? "")))}</b>${it.display_original && it.display_original !== it.display_price ? `<span class="orig">${esc(it.display_original)}</span>` : ""}</div>
+      <div>${stockHtml(it)}</div>
+      ${it.sale_end ? `<div class="meta">販售至 ${esc(it.sale_end)}</div>` : ""}
+      <div class="links"><a href="${esc(it.url)}" target="_blank" rel="noopener">開啟商品頁</a></div>
+    </div>
+  </div>`;
+}
+
+function render(d){
+  $("checkedAt").textContent = d.checked_at || "—";
+  const dp = d.dollar_products || [];
+  $("dollar").innerHTML = dp.length ? dp.map(productCard).join("") : `<p class="sub">今天沒有 1 元體驗商品。</p>`;
+
+  const c = d.coupon;
+  if (!c) {
+    $("coupon").innerHTML = `<p class="sub">今天沒有新客優惠券。</p>`;
+  } else {
+    const benefit = c.discount_type === "FIXED" && c.discount_amount ? `折 $${c.discount_amount}` : (c.discount_rate ? `折扣率 ${c.discount_rate}` : "見活動頁");
+    $("coupon").innerHTML = `
+      <div class="name">${esc(c.title || "")}</div>
+      <div class="price"><b>${esc(benefit)}</b>${c.min_order ? `<span class="meta">，滿 $${fmt(c.min_order)} 可用</span>` : ""}</div>
+      ${typeof c.remaining === "number" ? `<div>剩 <span class="coupon-num">${fmt(c.remaining)}</span> 張 <span class="meta">（已領 ${fmt(c.issued)}／上限 ${fmt(c.max_issue)}）</span></div>` : ""}
+      <div class="meta">領券期間 ${esc(c.issue_start || "")} ~ ${esc(c.issue_end || "")}，券可用至 ${esc(c.valid_end || "")}</div>`;
+  }
+
+  const cp = d.coupon_products || {};
+  if (cp.error) {
+    $("couponProducts").innerHTML = `<p class="err">適用商品查詢失敗</p>`;
+  } else {
+    const items = cp.items || [];
+    $("couponProducts").innerHTML = `<p class="sub">共 ${fmt(cp.total)} 件可用券，以下為活動頁第一頁 ${items.length} 件：</p>` + items.map(productCard).join("");
+  }
+
+  const pop = d.popular_top5 || [];
+  $("popular").innerHTML = pop.length
+    ? `<ol class="pop">${pop.map(it => `<li><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.name || "")}</a> <span class="meta">${esc(it.display_price || "")}</span></li>`).join("")}</ol>`
+    : `<p class="sub">暫無排行資料。</p>`;
+}
+
+async function load(manual){
+  const btn = $("refreshBtn");
+  btn.disabled = true;
+  $("status").textContent = manual ? "更新中…" : "";
+  try {
+    const r = await fetch("data.json?t=" + Date.now(), {cache: "no-store"});
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    const d = await r.json();
+    render(d);
+    $("status").textContent = "已更新：" + new Date().toLocaleTimeString("zh-TW", {hour12:false});
+  } catch (e) {
+    $("status").innerHTML = `<span class="err">讀取資料失敗，請稍後再按更新。</span>`;
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+$("refreshBtn").addEventListener("click", () => load(true));
+load(false);
+setInterval(() => load(false), 60000);
+</script>
+</body>
+</html>
