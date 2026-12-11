@@ -114,20 +114,22 @@ function productCard(it){
 }
 
 function scheduleHtml(s){
-  if (!s || !Array.isArray(s.periods) || !s.periods.length) {
+  const today = new Intl.DateTimeFormat("en-CA", {timeZone: "Asia/Taipei"}).format(new Date());
+  const periods = (s && Array.isArray(s.periods) ? s.periods : [])
+    .filter(p => p.status !== "ended" && (!p.end || p.end >= today));
+  if (!periods.length) {
     return `<p class="sub">檔期偵查中，稍後自動更新。</p>`;
   }
   const badge = st => st === "current" ? `<span class="badge">進行中</span>`
-    : st === "upcoming" ? `<span class="badge">即將開始</span>`
-    : `<span class="meta">已結束</span>`;
+    : `<span class="badge">即將開始</span>`;
   const md = v => { const p = String(v || "").split("-"); return p.length === 3 ? `${Number(p[1])}/${Number(p[2])}` : esc(v); };
-  let h = s.periods.map(p => `
+  let h = periods.map(p => `
     <div class="card"><div>
       <div class="name">${md(p.start)} – ${md(p.end)}　${esc(p.name || "")} 只要 $1 ${badge(p.status)}</div>
       ${p.status === "upcoming" && typeof p.days_until_start === "number" ? `<div class="meta">還有 ${fmt(p.days_until_start)} 天開始</div>` : ""}
       <div class="links"><a href="${esc(p.url || "#")}" target="_blank" rel="noopener">官方活動頁</a></div>
     </div></div>`).join("");
-  (s.gaps || []).forEach(g => {
+  (s.gaps || []).filter(g => !g.end || g.end >= today).forEach(g => {
     h += `<p class="sub">${md(g.start)} – ${md(g.end)}：${esc(g.note || "尚未找到官方活動頁")}</p>`;
   });
   if (s.eligibility_note) h += `<p class="sub">${esc(s.eligibility_note)}</p>`;
