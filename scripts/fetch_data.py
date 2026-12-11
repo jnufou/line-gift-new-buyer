@@ -55,17 +55,30 @@ KNOWN_PERIODS = [
 ]
 
 
-def fetch(url, accept="application/json", retries=3):
+def fetch(url, accept="application/json", retries=5):
+    import subprocess
     last = None
     for i in range(retries):
         try:
-            req = urllib.request.Request(url, headers={
-                "User-Agent": UA, "Accept": accept, "Accept-Language": "zh-TW,zh;q=0.9"})
-            with urllib.request.urlopen(req, timeout=30) as r:
-                return r.read().decode("utf-8", "ignore")
+            r = subprocess.run(
+                ["curl", "-s", "--compressed", "--max-time", "30",
+                 "-A", UA, "-H", f"Accept: {accept}",
+                 "-H", "Accept-Language: zh-TW,zh;q=0.9",
+                 "-w", chr(10) + "__HTTP__%{http_code}", url],
+                capture_output=True, timeout=45)
+            out = r.stdout.decode("utf-8", "ignore")
+            body, _, code = out.rpartition(chr(10) + "__HTTP__")
+            code = code.strip()
+            if code.startswith("4") and code not in ("408", "429"):
+                raise RuntimeError(f"fetch failed: {url} (HTTP {code})")
+            if r.returncode == 0 and code.startswith("2") and body:
+                return body
+            last = f"curl exit {r.returncode} http {code}"
+        except RuntimeError:
+            raise
         except Exception as e:
             last = e
-            time.sleep(2 * (i + 1))
+        time.sleep(2 * (i + 1))
     raise RuntimeError(f"fetch failed: {url} ({last})")
 
 
