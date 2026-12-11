@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "checked_at": "2026-12-12 01:00:53",
+  "checked_at": "2026-12-12 01:15:41",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
@@ -98,12 +98,12 @@
       "display_original": "$45",
       "status": "SALE",
       "url": "https://giftshop-tw.line.me/products/322609975",
-      "stock": 4363,
+      "stock": 4356,
       "sale_start": "2026-12-01 00:00",
       "sale_end": "2026-12-31 23:59",
-      "view_count": 220651,
+      "view_count": 211261,
       "total": 9400,
-      "sold": 5037,
+      "sold": 5044,
       "campaign_slug": "202612_7-11_breakfast"
     }
   ],
@@ -114,9 +114,9 @@
     "discount_amount": 90.0,
     "discount_rate": null,
     "min_order": 100,
-    "issued": 2703,
+    "issued": 2727,
     "max_issue": 20000,
-    "remaining": 17297,
+    "remaining": 17273,
     "limit_per_id": 1,
     "issue_start": "2026-12-11 00:00",
     "issue_end": "2026-12-14 21:59",
@@ -139,10 +139,10 @@
         "display_original": "$260",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322525195",
-        "stock": 272671,
+        "stock": 272633,
         "sale_start": "2026-07-01 00:00",
         "sale_end": "2026-12-31 23:59",
-        "view_count": 2009779
+        "view_count": 1989891
       },
       {
         "id": 322423134,
@@ -155,10 +155,10 @@
         "display_original": "$175",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322423134",
-        "stock": 75482,
+        "stock": 75467,
         "sale_start": "2026-01-01 00:00",
         "sale_end": "2026-12-17 11:59",
-        "view_count": 770485
+        "view_count": 774879
       },
       {
         "id": 322607016,
@@ -171,10 +171,10 @@
         "display_original": "$260",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322607016",
-        "stock": 33866,
+        "stock": 33855,
         "sale_start": "2026-12-01 00:00",
         "sale_end": "2027-01-03 23:59",
-        "view_count": 345585
+        "view_count": 361733
       },
       {
         "id": 322423912,
@@ -187,10 +187,10 @@
         "display_original": "$400",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322423912",
-        "stock": 453589,
+        "stock": 453576,
         "sale_start": "2025-12-11 12:00",
         "sale_end": "2026-12-17 11:59",
-        "view_count": 651778
+        "view_count": 647894
       },
       {
         "id": 322607040,
@@ -203,10 +203,10 @@
         "display_original": "$285",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322607040",
-        "stock": 18115,
+        "stock": 18106,
         "sale_start": "2026-12-03 00:00",
         "sale_end": "2026-12-21 23:59",
-        "view_count": 307811
+        "view_count": 329271
       },
       {
         "id": 322458142,
@@ -219,10 +219,10 @@
         "display_original": "$260",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322458142",
-        "stock": 306392,
+        "stock": 306386,
         "sale_start": "2026-02-09 16:00",
         "sale_end": "2026-12-17 11:59",
-        "view_count": 660859
+        "view_count": 656147
       },
       {
         "id": 322423859,
@@ -235,10 +235,10 @@
         "display_original": "$260",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322423859",
-        "stock": 568425,
+        "stock": 568417,
         "sale_start": "2025-12-11 12:00",
         "sale_end": "2026-12-17 11:59",
-        "view_count": 499599
+        "view_count": 496978
       },
       {
         "id": 322539608,
@@ -251,10 +251,10 @@
         "display_original": "$495",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322539608",
-        "stock": 907322,
+        "stock": 907319,
         "sale_start": "2026-07-22 10:00",
         "sale_end": "2026-12-17 11:59",
-        "view_count": 311694
+        "view_count": 310635
       },
       {
         "id": 322607047,
@@ -267,10 +267,10 @@
         "display_original": "$240",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322607047",
-        "stock": 24948,
+        "stock": 24947,
         "sale_start": "2026-12-03 00:00",
         "sale_end": "2026-12-21 23:59",
-        "view_count": 185938
+        "view_count": 192225
       }
     ]
   },
