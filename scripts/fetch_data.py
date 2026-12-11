@@ -16,9 +16,43 @@ from pathlib import Path
 
 TPE = timezone(timedelta(hours=8))
 BASE = "https://giftshop-tw.line.me"
+LANDPRESS = "https://gift-shop.landpress.line.me"
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
 OUT = Path(__file__).resolve().parent.parent / "data.json"
+
+# 新客 1 元檔期的官方活動頁不在活動 API 裡，而是每期一頁的 landpress 頁面
+# （YYYYMM_<slug>），提前發布但未被列表。以下 slug 來自已核對頁面與常見
+# 品牌/品項組合；程式只收錄實際開啟成功且頁面明載活動期間的檔期。
+SCHEDULE_SLUGS = [
+    "7-11_breakfast", "7-11_coffee", "7-11_HotAmericano", "7-11_americano",
+    "7-11_HotLatte", "7-11_latte", "7-11_icecream", "7-11_tea", "7-11_milktea",
+    "family_icecream", "family_coffee", "family_breakfast",
+    "family_HotAmericano", "family_latte", "family_tea",
+    "McDonalds_McMuffin", "McDonalds_breakfast", "McDonalds_coffee",
+    "McDonalds_burger", "McDonalds_icecream", "McDonalds_fries",
+    "McDonalds_chicken",
+    "starbucks_coffee", "starbucks_latte", "starbucks_breakfast",
+    "mos_burger", "mos_breakfast", "mos_coffee",
+    "kfc_chicken", "kfc_burger", "kfc_breakfast", "kfc_eggtart",
+    "hilife_coffee", "hilife_breakfast", "okmart_coffee",
+]
+
+# 已逐頁核對的檔期（2026-12-11）。偵查失敗時作為後備，偵查成功時以頁面為準。
+KNOWN_PERIODS = [
+    {"slug": "202612_family_icecream", "start": "2026-12-01", "end": "2026-12-04",
+     "name": "全家 Fami霜淇淋（口味不限）"},
+    {"slug": "202612_7-11_breakfast", "start": "2026-12-05", "end": "2026-12-18",
+     "name": "7-ELEVEN 45元超值餐購物金"},
+    {"slug": "202612_7-11_HotAmericano", "start": "2026-12-19", "end": "2026-12-26",
+     "name": "7-ELEVEN CITY CAFE 熱美式咖啡（大）"},
+    {"slug": "202612_McDonalds_McMuffin", "start": "2026-12-27", "end": "2026-12-31",
+     "name": "麥當勞 豬肉滿福堡加蛋"},
+    {"slug": "202701_7-11_coffee", "start": "2027-01-01", "end": "2027-01-10",
+     "name": "7-ELEVEN CITY CAFE 熱美式咖啡（大）"},
+    {"slug": "202701_7-11_breakfast", "start": "2027-01-16", "end": "2027-01-31",
+     "name": "7-ELEVEN 45元超值餐購物金"},
+]
 
 
 def fetch(url, accept="application/json", retries=3):
@@ -85,6 +119,10 @@ def product_stock(pid):
             total = int(tm.group(1).replace(",", ""))
             out["total"] = total
             out["sold"] = total - out["stock"]
+        # 當期商品說明通常連著它自己的 landpress 活動頁，取出 slug 供檔期偵查。
+        sm = re.search(r"(20\d{4}_[A-Za-z0-9][A-Za-z0-9\-_]*)", text + " " + html)
+        if sm:
+            out["campaign_slug"] = sm.group(1)
         return out
     except Exception as e:
         return {"error": str(e)}
@@ -107,6 +145,125 @@ def slim(p, with_stock=True):
         item.update(product_stock(p["id"]))
         time.sleep(0.4)
     return item
+
+
+def _strip_html(html):
+    text = re.sub(r"<script.*?</script>", " ", html, flags=re.S)
+    text = re.sub(r"<style.*?</style>", " ", text, flags=re.S)
+    text = re.sub(r"<[^>]+>", " ", text)
+    return re.sub(r"\s+", " ", text)
+
+
+def parse_landpress(slug, html):
+    """解析 landpress 活動頁；沒有明載活動期間就回傳 None，不臆測。"""
+    text = _strip_html(html)
+    if "活動期間" not in text or ("1元" not in text and "新客" not in text):
+        return None
+    m = re.search(
+        r"(\d{4})年(\d{1,2})月(\d{1,2})日[^0-9]{0,8}00:00\s*-\s*"
+        r"(\d{4})年(\d{1,2})月(\d{1,2})日[^0-9]{0,8}23:59", text)
+    if not m:
+        return None
+    from datetime import date
+    sy, sm_, sd, ey, em, ed = (int(x) for x in m.groups())
+    try:
+        start = date(sy, sm_, sd)
+        end = date(ey, em, ed)
+    except ValueError:
+        return None
+    if end < start:  # 官方頁曾把結束年份誤植（如 2021），以開始年份校正
+        try:
+            fixed = date(sy, em, ed)
+            end = fixed if fixed >= start else date(sy + 1, em, ed)
+        except ValueError:
+            return None
+    name = None
+    tm = re.search(r"<title>(.*?)</title>", html, re.S)
+    if tm:
+        title = re.sub(r"\s+", " ", tm.group(1)).strip()
+        nm = re.search(r"送禮\s*(.+?)\s*只要1元", title)
+        name = nm.group(1).strip() if nm else title
+    if not name:
+        nm = re.search(r"活動指定商品\s*(.+?)\s*(?:\[新客限定|三、活動說明)", text)
+        name = nm.group(1).strip() if nm else slug
+    return {"slug": slug, "start": start.isoformat(), "end": end.isoformat(),
+            "name": name, "url": f"{LANDPRESS}/{slug}/", "source": "landpress"}
+
+
+def annotate_schedule(periods, now):
+    from datetime import date
+    today = now.date()
+    out = []
+    for p in sorted(periods, key=lambda x: (x["start"], x["slug"])):
+        s = date.fromisoformat(p["start"])
+        e = date.fromisoformat(p["end"])
+        q = dict(p)
+        q.setdefault("url", f"{LANDPRESS}/{p['slug']}/")
+        q["status"] = "ended" if today > e else ("current" if s <= today <= e else "upcoming")
+        q["days_until_start"] = (s - today).days
+        out.append(q)
+    gaps = []
+    for a, b in zip(out, out[1:]):
+        ae = date.fromisoformat(a["end"])
+        bs = date.fromisoformat(b["start"])
+        if (bs - ae).days > 1:
+            gaps.append({"start": (ae + timedelta(days=1)).isoformat(),
+                         "end": (bs - timedelta(days=1)).isoformat(),
+                         "note": "此空缺尚未找到官方活動頁，可能尚未發布或名稱不同"})
+    nxt = next((p for p in out if p["status"] == "upcoming"), None)
+    return {"checked_at": now.strftime("%Y-%m-%d %H:%M:%S"),
+            "periods": out, "gaps": gaps, "next_period": nxt,
+            "eligibility_note": "新客資格以每期開始前從未成立任何訂單為準；買過任一期，後續各期即不符合新客資格。"}
+
+
+def discover_schedule(now, extra_slugs=None):
+    months = []
+    y, mo = now.year, now.month
+    for _ in range(2):
+        months.append(f"{y}{mo:02d}")
+        mo += 1
+        if mo > 12:
+            y, mo = y + 1, 1
+    candidates = []
+    for prefix in months:
+        candidates += [f"{prefix}_{s}" for s in SCHEDULE_SLUGS]
+        candidates += [p["slug"] for p in KNOWN_PERIODS if p["slug"].startswith(prefix)]
+    candidates += list(extra_slugs or [])
+    found = {}
+    for slug in dict.fromkeys(candidates):
+        try:
+            html = fetch(f"{LANDPRESS}/{slug}/", accept="text/html", retries=1)
+        except Exception:
+            continue
+        p = parse_landpress(slug, html)
+        if p:
+            found[slug] = p
+        time.sleep(0.15)
+    # 偵查不到的已知檔期（例如暫時連不上）保留已核對版本，並標明來源。
+    for p in KNOWN_PERIODS:
+        if p["slug"][:6] in months and p["slug"] not in found:
+            q = dict(p)
+            q["url"] = f"{LANDPRESS}/{p['slug']}/"
+            q["source"] = "verified_2026-12-11"
+            found[p["slug"]] = q
+    return annotate_schedule(list(found.values()), now)
+
+
+def load_schedule(now, extra_slugs=None):
+    """檔期每 12 小時重新偵查一次；其間沿用上一份 data.json 的檔期並更新狀態。"""
+    try:
+        prev = json.loads(OUT.read_text(encoding="utf-8"))
+        sched = prev.get("schedule") or {}
+        checked = sched.get("checked_at")
+        if checked and sched.get("periods"):
+            age = now - datetime.strptime(checked, "%Y-%m-%d %H:%M:%S").replace(tzinfo=TPE)
+            if age < timedelta(hours=12):
+                kept = annotate_schedule(sched["periods"], now)
+                kept["checked_at"] = checked
+                return kept
+    except Exception:
+        pass
+    return discover_schedule(now, extra_slugs)
 
 
 def main():
@@ -163,11 +320,19 @@ def main():
         except Exception as e:
             coupon_products["error"] = str(e)
 
+    extra_slugs = [d["campaign_slug"] for d in dollar if d.get("campaign_slug")]
+    try:
+        schedule = load_schedule(now, extra_slugs)
+    except Exception as e:
+        schedule = {"checked_at": now.strftime("%Y-%m-%d %H:%M:%S"), "periods": [],
+                    "gaps": [], "next_period": None, "error": str(e)}
+
     snapshot = {
         "date": now.strftime("%Y-%m-%d"),
         "checked_at": now.strftime("%Y-%m-%d %H:%M:%S"),
         "timezone": "Asia/Taipei",
         "promotion_url": f"{BASE}/promotion/new-buyer",
+        "schedule": schedule,
         "dollar_products": dollar,
         "coupon": coupon,
         "coupon_products": coupon_products,
