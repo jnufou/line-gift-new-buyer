@@ -1,8 +1,91 @@
 {
   "date": "2026-12-11",
-  "checked_at": "2026-12-11 12:55:30",
+  "checked_at": "2026-12-11 13:29:41",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
+  "schedule": {
+    "checked_at": "2026-12-11 13:29:41",
+    "periods": [
+      {
+        "slug": "202612_family_icecream",
+        "start": "2026-12-01",
+        "end": "2026-12-04",
+        "name": "全家 Fami霜淇淋（口味不限）",
+        "url": "https://gift-shop.landpress.line.me/202612_family_icecream/",
+        "source": "verified_2026-12-11",
+        "status": "ended",
+        "days_until_start": -10
+      },
+      {
+        "slug": "202612_7-11_breakfast",
+        "start": "2026-12-05",
+        "end": "2026-12-18",
+        "name": "7-ELEVEN 45元超值餐購物金",
+        "url": "https://gift-shop.landpress.line.me/202612_7-11_breakfast/",
+        "source": "verified_2026-12-11",
+        "status": "current",
+        "days_until_start": -6
+      },
+      {
+        "slug": "202612_7-11_HotAmericano",
+        "start": "2026-12-19",
+        "end": "2026-12-26",
+        "name": "7-ELEVEN CITY CAFE 熱美式咖啡（大）",
+        "url": "https://gift-shop.landpress.line.me/202612_7-11_HotAmericano/",
+        "source": "verified_2026-12-11",
+        "status": "upcoming",
+        "days_until_start": 8
+      },
+      {
+        "slug": "202612_McDonalds_McMuffin",
+        "start": "2026-12-27",
+        "end": "2026-12-31",
+        "name": "麥當勞 豬肉滿福堡加蛋",
+        "url": "https://gift-shop.landpress.line.me/202612_McDonalds_McMuffin/",
+        "source": "verified_2026-12-11",
+        "status": "upcoming",
+        "days_until_start": 16
+      },
+      {
+        "slug": "202701_7-11_coffee",
+        "start": "2027-01-01",
+        "end": "2027-01-10",
+        "name": "7-ELEVEN CITY CAFE 熱美式咖啡（大）",
+        "url": "https://gift-shop.landpress.line.me/202701_7-11_coffee/",
+        "source": "verified_2026-12-11",
+        "status": "upcoming",
+        "days_until_start": 21
+      },
+      {
+        "slug": "202701_7-11_breakfast",
+        "start": "2027-01-16",
+        "end": "2027-01-31",
+        "name": "7-ELEVEN 45元超值餐購物金",
+        "url": "https://gift-shop.landpress.line.me/202701_7-11_breakfast/",
+        "source": "verified_2026-12-11",
+        "status": "upcoming",
+        "days_until_start": 36
+      }
+    ],
+    "gaps": [
+      {
+        "start": "2027-01-11",
+        "end": "2027-01-15",
+        "note": "此空缺尚未找到官方活動頁，可能尚未發布或名稱不同"
+      }
+    ],
+    "next_period": {
+      "slug": "202612_7-11_HotAmericano",
+      "start": "2026-12-19",
+      "end": "2026-12-26",
+      "name": "7-ELEVEN CITY CAFE 熱美式咖啡（大）",
+      "url": "https://gift-shop.landpress.line.me/202612_7-11_HotAmericano/",
+      "source": "verified_2026-12-11",
+      "status": "upcoming",
+      "days_until_start": 8
+    },
+    "eligibility_note": "新客資格以每期開始前從未成立任何訂單為準；買過任一期，後續各期即不符合新客資格。"
+  },
   "dollar_products": [
     {
       "id": 322609975,
@@ -15,12 +98,13 @@
       "display_original": "$45",
       "status": "SALE",
       "url": "https://giftshop-tw.line.me/products/322609975",
-      "stock": 4586,
+      "stock": 4574,
       "sale_start": "2026-12-01 00:00",
       "sale_end": "2026-12-31 23:59",
       "view_count": 220651,
       "total": 9400,
-      "sold": 4814
+      "sold": 4826,
+      "campaign_slug": "202612_7-11_breakfast"
     }
   ],
   "coupon": {
@@ -30,9 +114,9 @@
     "discount_amount": 90.0,
     "discount_rate": null,
     "min_order": 100,
-    "issued": 1292,
+    "issued": 1354,
     "max_issue": 20000,
-    "remaining": 18708,
+    "remaining": 18646,
     "limit_per_id": 1,
     "issue_start": "2026-12-11 00:00",
     "issue_end": "2026-12-14 21:59",
@@ -55,10 +139,11 @@
         "display_original": "$260",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322525195",
-        "stock": 273637,
+        "stock": 273523,
         "sale_start": "2026-07-01 00:00",
         "sale_end": "2026-12-31 23:59",
-        "view_count": 2009779
+        "view_count": 2009779,
+        "campaign_slug": "202611_birthday"
       },
       {
         "id": 322423134,
@@ -71,10 +156,11 @@
         "display_original": "$175",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322423134",
-        "stock": 75971,
+        "stock": 75881,
         "sale_start": "2026-01-01 00:00",
         "sale_end": "2026-12-17 11:59",
-        "view_count": 770485
+        "view_count": 770485,
+        "campaign_slug": "202611_birthday"
       },
       {
         "id": 322607016,
@@ -87,10 +173,11 @@
         "display_original": "$260",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322607016",
-        "stock": 34540,
+        "stock": 34489,
         "sale_start": "2026-12-01 00:00",
         "sale_end": "2027-01-03 23:59",
-        "view_count": 345585
+        "view_count": 345585,
+        "campaign_slug": "202611_birthday"
       },
       {
         "id": 322423912,
@@ -103,10 +190,11 @@
         "display_original": "$400",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322423912",
-        "stock": 454139,
+        "stock": 454088,
         "sale_start": "2025-12-11 12:00",
         "sale_end": "2026-12-17 11:59",
-        "view_count": 651778
+        "view_count": 651778,
+        "campaign_slug": "202611_birthday"
       },
       {
         "id": 322607040,
@@ -119,10 +207,11 @@
         "display_original": "$285",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322607040",
-        "stock": 18930,
+        "stock": 18886,
         "sale_start": "2026-12-03 00:00",
         "sale_end": "2026-12-21 23:59",
-        "view_count": 307811
+        "view_count": 307811,
+        "campaign_slug": "202611_birthday"
       },
       {
         "id": 322458142,
@@ -135,10 +224,11 @@
         "display_original": "$260",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322458142",
-        "stock": 306225,
+        "stock": 306203,
         "sale_start": "2026-02-09 16:00",
         "sale_end": "2026-12-17 11:59",
-        "view_count": 660859
+        "view_count": 660859,
+        "campaign_slug": "202611_birthday"
       },
       {
         "id": 322423859,
@@ -151,10 +241,11 @@
         "display_original": "$260",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322423859",
-        "stock": 568503,
+        "stock": 568477,
         "sale_start": "2025-12-11 12:00",
         "sale_end": "2026-12-17 11:59",
-        "view_count": 499599
+        "view_count": 499599,
+        "campaign_slug": "202611_birthday"
       },
       {
         "id": 322539608,
@@ -167,10 +258,11 @@
         "display_original": "$495",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322539608",
-        "stock": 907411,
+        "stock": 907395,
         "sale_start": "2026-07-22 10:00",
         "sale_end": "2026-12-17 11:59",
-        "view_count": 311694
+        "view_count": 311694,
+        "campaign_slug": "202611_birthday"
       },
       {
         "id": 322607047,
@@ -183,10 +275,11 @@
         "display_original": "$240",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322607047",
-        "stock": 25208,
+        "stock": 25196,
         "sale_start": "2026-12-03 00:00",
         "sale_end": "2026-12-21 23:59",
-        "view_count": 185938
+        "view_count": 185938,
+        "campaign_slug": "202611_birthday"
       }
     ]
   },
