@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "checked_at": "2026-12-12 07:00:45",
+  "checked_at": "2026-12-12 07:15:48",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
@@ -98,12 +98,12 @@
       "display_original": "$45",
       "status": "SALE",
       "url": "https://giftshop-tw.line.me/products/322609975",
-      "stock": 4291,
+      "stock": 4287,
       "sale_start": "2026-12-01 00:00",
       "sale_end": "2026-12-31 23:59",
       "view_count": 211261,
       "total": 9400,
-      "sold": 5109,
+      "sold": 5113,
       "campaign_slug": "202612_7-11_breakfast"
     }
   ],
@@ -114,9 +114,9 @@
     "discount_amount": 90.0,
     "discount_rate": null,
     "min_order": 100,
-    "issued": 2901,
+    "issued": 2917,
     "max_issue": 20000,
-    "remaining": 17099,
+    "remaining": 17083,
     "limit_per_id": 1,
     "issue_start": "2026-12-11 00:00",
     "issue_end": "2026-12-14 21:59",
@@ -139,7 +139,7 @@
         "display_original": "$260",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322525195",
-        "stock": 272364,
+        "stock": 272331,
         "sale_start": "2026-07-01 00:00",
         "sale_end": "2026-12-31 23:59",
         "view_count": 1989891
@@ -155,7 +155,7 @@
         "display_original": "$175",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322423134",
-        "stock": 75350,
+        "stock": 75344,
         "sale_start": "2026-01-01 00:00",
         "sale_end": "2026-12-17 11:59",
         "view_count": 774879
@@ -171,7 +171,7 @@
         "display_original": "$260",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322607016",
-        "stock": 33802,
+        "stock": 33791,
         "sale_start": "2026-12-01 00:00",
         "sale_end": "2027-01-03 23:59",
         "view_count": 361733
@@ -187,7 +187,7 @@
         "display_original": "$400",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322423912",
-        "stock": 453498,
+        "stock": 453487,
         "sale_start": "2025-12-11 12:00",
         "sale_end": "2026-12-17 11:59",
         "view_count": 647894
@@ -203,7 +203,7 @@
         "display_original": "$285",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322607040",
-        "stock": 18032,
+        "stock": 18024,
         "sale_start": "2026-12-03 00:00",
         "sale_end": "2026-12-21 23:59",
         "view_count": 329271
@@ -219,7 +219,7 @@
         "display_original": "$260",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322458142",
-        "stock": 306339,
+        "stock": 306331,
         "sale_start": "2026-02-09 16:00",
         "sale_end": "2026-12-17 11:59",
         "view_count": 656147
@@ -235,7 +235,7 @@
         "display_original": "$260",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322423859",
-        "stock": 568387,
+        "stock": 568384,
         "sale_start": "2025-12-11 12:00",
         "sale_end": "2026-12-17 11:59",
         "view_count": 496978
@@ -251,7 +251,7 @@
         "display_original": "$495",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322539608",
-        "stock": 907290,
+        "stock": 907287,
         "sale_start": "2026-07-22 10:00",
         "sale_end": "2026-12-17 11:59",
         "view_count": 310635
@@ -267,7 +267,7 @@
         "display_original": "$155",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322423131",
-        "stock": 737140,
+        "stock": 737136,
         "sale_start": "2026-01-01 00:00",
         "sale_end": "2026-12-17 11:59",
         "view_count": 252792
@@ -300,6 +300,18 @@
       "url": "https://giftshop-tw.line.me/products/322605761"
     },
     {
+      "id": 322564508,
+      "name": "Happy New Year【7-ELEVEN】 日本靜岡濃抹茶拿鐵(大冰)(1杯$50/1組$150，最低購買3杯)",
+      "brand": "7-ELEVEN",
+      "image": "https://lcp-prod-obs.line-scdn.net/0hUZ4HObpaCnUJMRcENcd1IlhsBgQ6QA59YEkXSC15KBlABDFaXg87dU9wB0Z5WTZ8SV8VTFwyLxpECSZRXlckdlt0Bhl2BDNVVVMtWEx3KDBUXR1GNBE",
+      "sale_price": 75,
+      "discount_price": 50,
+      "display_price": "$50",
+      "display_original": "$75",
+      "status": "SALE",
+      "url": "https://giftshop-tw.line.me/products/322564508"
+    },
+    {
       "id": 322607016,
       "name": "【星巴克】2026 最罩神隊友",
       "brand": "星巴克",
@@ -312,28 +324,16 @@
       "url": "https://giftshop-tw.line.me/products/322607016"
     },
     {
-      "id": 322606980,
-      "name": "聖誕獻禮 限時兌換1+1【7-ELEVEN】 熱厚乳拿鐵(大)",
-      "brand": "7-ELEVEN",
-      "image": "https://lcp-prod-obs.line-scdn.net/0hhbrLtFicN01PNSoj2bZIGhxoOzx8RDNFJk0qcGtwFn47QyJHchsQKG53FwsVWyVpGBgZTStzFiUJBBF9Ew8tTmt8OhtqXyViG1AqcBp-ARgSQwtHKVsEWw",
-      "sale_price": 65,
-      "discount_price": 65,
-      "display_price": "$65",
-      "display_original": "$65",
-      "status": "OUTOFSTOCK",
-      "url": "https://giftshop-tw.line.me/products/322606980"
-    },
-    {
-      "id": 322599268,
-      "name": "感謝有你，心意一加一⭐ 【老協珍】熬雞精禮盒(7入) x 1盒 + 美顏飲(6入) x 1盒 贈 Hello Kitty 翻轉購物提袋",
-      "brand": "老協珍",
-      "image": "https://lcp-prod-obs.line-scdn.net/0heFSWMwCKOmluLib7cUZFPj9zNhhdXz5hB1YnVEprND8WRxVjLQAgeQ5oGxIzHgZgLkAlUDstHwYjFhZNOUgUajxrNAUgQi1jG0gLeihqGCwzQi1aUw4",
-      "sale_price": 2260,
-      "discount_price": 1588,
-      "display_price": "$1,588",
-      "display_original": "$2,260",
+      "id": 322268723,
+      "name": "為你充充電【infoThink】蠟筆小新磁吸充電座-溫泉造型(還能當手機支架)快速出貨",
+      "brand": "infoThink",
+      "image": "https://lcp-prod-obs.line-scdn.net/0hoFyHI1I8MGlEMS5cCTtPPhVsPBh3QDRhLUktVGB4EhIOACRaAw8ADAEwBQYOSQxgBF8vUBEyFQYJCRxNE1ceahZvBT8gXCc9Bx8XRAJuBRIZXSdaeRE",
+      "sale_price": 899,
+      "discount_price": 899,
+      "display_price": "$899",
+      "display_original": "$899",
       "status": "SALE",
-      "url": "https://giftshop-tw.line.me/products/322599268"
+      "url": "https://giftshop-tw.line.me/products/322268723"
     }
   ]
 }
