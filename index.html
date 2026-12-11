@@ -60,6 +60,11 @@
   </section>
 
   <section>
+    <h2>新客 1 元檔期（本月／下月）</h2>
+    <div id="schedule"><p class="sub">載入中…</p></div>
+  </section>
+
+  <section>
     <h2>新客優惠券</h2>
     <div id="coupon"><p class="sub">載入中…</p></div>
   </section>
@@ -108,10 +113,33 @@ function productCard(it){
   </div>`;
 }
 
+function scheduleHtml(s){
+  if (!s || !Array.isArray(s.periods) || !s.periods.length) {
+    return `<p class="sub">檔期偵查中，稍後自動更新。</p>`;
+  }
+  const badge = st => st === "current" ? `<span class="badge">進行中</span>`
+    : st === "upcoming" ? `<span class="badge">即將開始</span>`
+    : `<span class="meta">已結束</span>`;
+  const md = v => { const p = String(v || "").split("-"); return p.length === 3 ? `${Number(p[1])}/${Number(p[2])}` : esc(v); };
+  let h = s.periods.map(p => `
+    <div class="card"><div>
+      <div class="name">${md(p.start)} – ${md(p.end)}　${esc(p.name || "")} 只要 $1 ${badge(p.status)}</div>
+      ${p.status === "upcoming" && typeof p.days_until_start === "number" ? `<div class="meta">還有 ${fmt(p.days_until_start)} 天開始</div>` : ""}
+      <div class="links"><a href="${esc(p.url || "#")}" target="_blank" rel="noopener">官方活動頁</a></div>
+    </div></div>`).join("");
+  (s.gaps || []).forEach(g => {
+    h += `<p class="sub">${md(g.start)} – ${md(g.end)}：${esc(g.note || "尚未找到官方活動頁")}</p>`;
+  });
+  if (s.eligibility_note) h += `<p class="sub">${esc(s.eligibility_note)}</p>`;
+  if (s.checked_at) h += `<p class="sub">檔期偵查時間：${esc(s.checked_at)}（每 12 小時重新偵查官方活動頁）</p>`;
+  return h;
+}
+
 function render(d){
   $("checkedAt").textContent = d.checked_at || "—";
   const dp = d.dollar_products || [];
   $("dollar").innerHTML = dp.length ? dp.map(productCard).join("") : `<p class="sub">今天沒有 1 元體驗商品。</p>`;
+  $("schedule").innerHTML = scheduleHtml(d.schedule);
 
   const c = d.coupon;
   if (!c) {
