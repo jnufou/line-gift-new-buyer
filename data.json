@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-12",
-  "checked_at": "2026-12-12 20:15:44",
+  "date": "2026-12-13",
+  "checked_at": "2026-12-13 03:32:18",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
-    "checked_at": "2026-12-12 13:45:40",
+    "checked_at": "2026-12-13 03:32:18",
     "periods": [
       {
         "slug": "202612_family_icecream",
@@ -14,7 +14,7 @@
         "url": "https://gift-shop.landpress.line.me/202612_family_icecream/",
         "source": "verified_2026-12-11",
         "status": "ended",
-        "days_until_start": -11
+        "days_until_start": -12
       },
       {
         "slug": "202612_7-11_breakfast",
@@ -24,7 +24,7 @@
         "url": "https://gift-shop.landpress.line.me/202612_7-11_breakfast/",
         "source": "verified_2026-12-11",
         "status": "current",
-        "days_until_start": -7
+        "days_until_start": -8
       },
       {
         "slug": "202612_7-11_HotAmericano",
@@ -34,7 +34,7 @@
         "url": "https://gift-shop.landpress.line.me/202612_7-11_HotAmericano/",
         "source": "verified_2026-12-11",
         "status": "upcoming",
-        "days_until_start": 7
+        "days_until_start": 6
       },
       {
         "slug": "202612_McDonalds_McMuffin",
@@ -44,7 +44,7 @@
         "url": "https://gift-shop.landpress.line.me/202612_McDonalds_McMuffin/",
         "source": "verified_2026-12-11",
         "status": "upcoming",
-        "days_until_start": 15
+        "days_until_start": 14
       },
       {
         "slug": "202701_7-11_coffee",
@@ -54,7 +54,7 @@
         "url": "https://gift-shop.landpress.line.me/202701_7-11_coffee/",
         "source": "verified_2026-12-11",
         "status": "upcoming",
-        "days_until_start": 20
+        "days_until_start": 19
       },
       {
         "slug": "202701_7-11_breakfast",
@@ -64,7 +64,7 @@
         "url": "https://gift-shop.landpress.line.me/202701_7-11_breakfast/",
         "source": "verified_2026-12-11",
         "status": "upcoming",
-        "days_until_start": 35
+        "days_until_start": 34
       }
     ],
     "gaps": [
@@ -82,7 +82,7 @@
       "url": "https://gift-shop.landpress.line.me/202612_7-11_HotAmericano/",
       "source": "verified_2026-12-11",
       "status": "upcoming",
-      "days_until_start": 7
+      "days_until_start": 6
     },
     "eligibility_note": "新客資格以每期開始前從未成立任何訂單為準；買過任一期，後續各期即不符合新客資格。"
   },
@@ -98,12 +98,12 @@
       "display_original": "$45",
       "status": "SALE",
       "url": "https://giftshop-tw.line.me/products/322609975",
-      "stock": 4101,
+      "stock": 3966,
       "sale_start": "2026-12-01 00:00",
       "sale_end": "2026-12-31 23:59",
-      "view_count": 211261,
+      "view_count": 218444,
       "total": 9400,
-      "sold": 5299,
+      "sold": 5434,
       "campaign_slug": "202612_7-11_breakfast"
     }
   ],
@@ -114,9 +114,9 @@
     "discount_amount": 90.0,
     "discount_rate": null,
     "min_order": 100,
-    "issued": 4137,
+    "issued": 4687,
     "max_issue": 20000,
-    "remaining": 15863,
+    "remaining": 15313,
     "limit_per_id": 1,
     "issue_start": "2026-12-11 00:00",
     "issue_end": "2026-12-14 21:59",
@@ -139,10 +139,10 @@
         "display_original": "$260",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322525195",
-        "stock": 270766,
+        "stock": 269381,
         "sale_start": "2026-07-01 00:00",
         "sale_end": "2026-12-31 23:59",
-        "view_count": 1989891
+        "view_count": 1970281
       },
       {
         "id": 322423134,
@@ -155,26 +155,10 @@
         "display_original": "$175",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322423134",
-        "stock": 74645,
+        "stock": 74091,
         "sale_start": "2026-01-01 00:00",
         "sale_end": "2026-12-17 11:59",
-        "view_count": 774879
-      },
-      {
-        "id": 322607016,
-        "name": "【星巴克】2026 最罩神隊友",
-        "brand": "星巴克",
-        "image": "https://lcp-prod-obs.line-scdn.net/0hO78whSRJEBgFDg16Mh9vT1RTHGk2fxQQbHYNJSFFJXN1djwSRi4KB0tQHl4seywRRWAPIVANNXdINjw8Umg-G1dLHXRTewQoeC40NV9TJWNYYgcrOC4",
-        "sale_price": 260,
-        "discount_price": 250,
-        "display_price": "$250",
-        "display_original": "$260",
-        "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/322607016",
-        "stock": 33083,
-        "sale_start": "2026-12-01 00:00",
-        "sale_end": "2027-01-03 23:59",
-        "view_count": 361733
+        "view_count": 772986
       },
       {
         "id": 322423912,
@@ -187,10 +171,10 @@
         "display_original": "$400",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322423912",
-        "stock": 452708,
+        "stock": 452306,
         "sale_start": "2025-12-11 12:00",
         "sale_end": "2026-12-17 11:59",
-        "view_count": 647894
+        "view_count": 645776
       },
       {
         "id": 322607040,
@@ -203,10 +187,26 @@
         "display_original": "$285",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322607040",
-        "stock": 17109,
+        "stock": 16741,
         "sale_start": "2026-12-03 00:00",
         "sale_end": "2026-12-21 23:59",
-        "view_count": 329271
+        "view_count": 348825
+      },
+      {
+        "id": 322607016,
+        "name": "【星巴克】2026 最罩神隊友",
+        "brand": "星巴克",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hO78whSRJEBgFDg16Mh9vT1RTHGk2fxQQbHYNJSFFJXN1djwSRi4KB0tQHl4seywRRWAPIVANNXdINjw8Umg-G1dLHXRTewQoeC40NV9TJWNYYgcrOC4",
+        "sale_price": 260,
+        "discount_price": 250,
+        "display_price": "$250",
+        "display_original": "$260",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322607016",
+        "stock": 32813,
+        "sale_start": "2026-12-01 00:00",
+        "sale_end": "2027-01-03 23:59",
+        "view_count": 372739
       },
       {
         "id": 322458142,
@@ -219,10 +219,10 @@
         "display_original": "$260",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322458142",
-        "stock": 306348,
+        "stock": 306091,
         "sale_start": "2026-02-09 16:00",
         "sale_end": "2026-12-17 11:59",
-        "view_count": 656147
+        "view_count": 652266
       },
       {
         "id": 322423859,
@@ -235,10 +235,10 @@
         "display_original": "$260",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322423859",
-        "stock": 568169,
+        "stock": 567980,
         "sale_start": "2025-12-11 12:00",
         "sale_end": "2026-12-17 11:59",
-        "view_count": 496978
+        "view_count": 492989
       },
       {
         "id": 322539608,
@@ -251,10 +251,10 @@
         "display_original": "$495",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322539608",
-        "stock": 907067,
+        "stock": 906889,
         "sale_start": "2026-07-22 10:00",
         "sale_end": "2026-12-17 11:59",
-        "view_count": 310635
+        "view_count": 310963
       },
       {
         "id": 322423131,
@@ -267,10 +267,10 @@
         "display_original": "$155",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322423131",
-        "stock": 736774,
+        "stock": 736621,
         "sale_start": "2026-01-01 00:00",
         "sale_end": "2026-12-17 11:59",
-        "view_count": 252792
+        "view_count": 257965
       }
     ]
   },
