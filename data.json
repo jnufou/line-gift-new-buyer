@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-13",
-  "checked_at": "2026-12-13 16:09:17",
+  "date": "2026-12-14",
+  "checked_at": "2026-12-14 07:54:27",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
-    "checked_at": "2026-12-13 16:09:17",
+    "checked_at": "2026-12-14 07:54:27",
     "periods": [
       {
         "slug": "202612_family_icecream",
@@ -14,7 +14,7 @@
         "url": "https://gift-shop.landpress.line.me/202612_family_icecream/",
         "source": "verified_2026-12-11",
         "status": "ended",
-        "days_until_start": -12
+        "days_until_start": -13
       },
       {
         "slug": "202612_7-11_breakfast",
@@ -24,7 +24,7 @@
         "url": "https://gift-shop.landpress.line.me/202612_7-11_breakfast/",
         "source": "verified_2026-12-11",
         "status": "current",
-        "days_until_start": -8
+        "days_until_start": -9
       },
       {
         "slug": "202612_7-11_HotAmericano",
@@ -34,7 +34,7 @@
         "url": "https://gift-shop.landpress.line.me/202612_7-11_HotAmericano/",
         "source": "verified_2026-12-11",
         "status": "upcoming",
-        "days_until_start": 6
+        "days_until_start": 5
       },
       {
         "slug": "202612_McDonalds_McMuffin",
@@ -44,7 +44,7 @@
         "url": "https://gift-shop.landpress.line.me/202612_McDonalds_McMuffin/",
         "source": "verified_2026-12-11",
         "status": "upcoming",
-        "days_until_start": 14
+        "days_until_start": 13
       },
       {
         "slug": "202701_7-11_coffee",
@@ -54,7 +54,7 @@
         "url": "https://gift-shop.landpress.line.me/202701_7-11_coffee/",
         "source": "verified_2026-12-11",
         "status": "upcoming",
-        "days_until_start": 19
+        "days_until_start": 18
       },
       {
         "slug": "202701_7-11_breakfast",
@@ -64,7 +64,7 @@
         "url": "https://gift-shop.landpress.line.me/202701_7-11_breakfast/",
         "source": "verified_2026-12-11",
         "status": "upcoming",
-        "days_until_start": 34
+        "days_until_start": 33
       }
     ],
     "gaps": [
@@ -82,7 +82,7 @@
       "url": "https://gift-shop.landpress.line.me/202612_7-11_HotAmericano/",
       "source": "verified_2026-12-11",
       "status": "upcoming",
-      "days_until_start": 6
+      "days_until_start": 5
     },
     "eligibility_note": "新客資格以每期開始前從未成立任何訂單為準；買過任一期，後續各期即不符合新客資格。"
   },
@@ -98,12 +98,12 @@
       "display_original": "$45",
       "status": "SALE",
       "url": "https://giftshop-tw.line.me/products/322609975",
-      "stock": 3834,
+      "stock": 3476,
       "sale_start": "2026-12-01 00:00",
       "sale_end": "2026-12-31 23:59",
-      "view_count": 218444,
+      "view_count": 231621,
       "total": 9400,
-      "sold": 5566,
+      "sold": 5924,
       "campaign_slug": "202612_7-11_breakfast"
     }
   ],
@@ -114,9 +114,9 @@
     "discount_amount": 90.0,
     "discount_rate": null,
     "min_order": 100,
-    "issued": 5686,
+    "issued": 6872,
     "max_issue": 20000,
-    "remaining": 14314,
+    "remaining": 13128,
     "limit_per_id": 1,
     "issue_start": "2026-12-11 00:00",
     "issue_end": "2026-12-14 21:59",
@@ -126,7 +126,7 @@
     "brand_id": null
   },
   "coupon_products": {
-    "total": 696,
+    "total": 698,
     "items": [
       {
         "id": 322525195,
@@ -139,10 +139,10 @@
         "display_original": "$260",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322525195",
-        "stock": 267059,
+        "stock": 266498,
         "sale_start": "2026-07-01 00:00",
         "sale_end": "2026-12-31 23:59",
-        "view_count": 1970281
+        "view_count": 1950685
       },
       {
         "id": 322423134,
@@ -155,10 +155,10 @@
         "display_original": "$175",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322423134",
-        "stock": 73193,
+        "stock": 72817,
         "sale_start": "2026-01-01 00:00",
         "sale_end": "2026-12-17 11:59",
-        "view_count": 772986
+        "view_count": 770116
       },
       {
         "id": 322423912,
@@ -171,10 +171,10 @@
         "display_original": "$400",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322423912",
-        "stock": 451527,
+        "stock": 451314,
         "sale_start": "2025-12-11 12:00",
         "sale_end": "2026-12-17 11:59",
-        "view_count": 645776
+        "view_count": 640249
       },
       {
         "id": 322607040,
@@ -187,10 +187,10 @@
         "display_original": "$285",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322607040",
-        "stock": 16092,
+        "stock": 15602,
         "sale_start": "2026-12-03 00:00",
         "sale_end": "2026-12-21 23:59",
-        "view_count": 348825
+        "view_count": 363248
       },
       {
         "id": 322607016,
@@ -203,10 +203,10 @@
         "display_original": "$260",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322607016",
-        "stock": 32282,
+        "stock": 31919,
         "sale_start": "2026-12-01 00:00",
         "sale_end": "2027-01-03 23:59",
-        "view_count": 372739
+        "view_count": 382774
       },
       {
         "id": 322458142,
@@ -219,10 +219,10 @@
         "display_original": "$260",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322458142",
-        "stock": 305636,
+        "stock": 305886,
         "sale_start": "2026-02-09 16:00",
         "sale_end": "2026-12-17 11:59",
-        "view_count": 652266
+        "view_count": 650178
       },
       {
         "id": 322423859,
@@ -235,10 +235,10 @@
         "display_original": "$260",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322423859",
-        "stock": 567596,
+        "stock": 567612,
         "sale_start": "2025-12-11 12:00",
         "sale_end": "2026-12-17 11:59",
-        "view_count": 492989
+        "view_count": 485337
       },
       {
         "id": 322539608,
@@ -251,10 +251,10 @@
         "display_original": "$495",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322539608",
-        "stock": 906517,
+        "stock": 906513,
         "sale_start": "2026-07-22 10:00",
         "sale_end": "2026-12-17 11:59",
-        "view_count": 310963
+        "view_count": 310900
       },
       {
         "id": 322423131,
@@ -267,26 +267,14 @@
         "display_original": "$155",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322423131",
-        "stock": 736326,
+        "stock": 736209,
         "sale_start": "2026-01-01 00:00",
         "sale_end": "2026-12-17 11:59",
-        "view_count": 257965
+        "view_count": 260680
       }
     ]
   },
   "popular_top5": [
-    {
-      "id": 322605771,
-      "name": "[限時兌換1+1]【肯德基】原味蛋撻禮盒 好禮即享券",
-      "brand": "肯德基",
-      "image": "https://lcp-prod-obs.line-scdn.net/0hGP4OlqTRGH8JNgUdBApnKFhrFA46Rxx3YE4FQi02OSltWA1PYBMHcFt2FgRYByR2SVgHRlw1PRBEDjRbXlA2fFtzFRR5BiB1a1QHUkg3OjpUWg9MNBY",
-      "sale_price": 294,
-      "discount_price": 294,
-      "display_price": "$294",
-      "display_original": "$294",
-      "status": "SALE",
-      "url": "https://giftshop-tw.line.me/products/322605771"
-    },
     {
       "id": 322525195,
       "name": "【星巴克】生日星願 甜蜜任選",
@@ -300,16 +288,28 @@
       "url": "https://giftshop-tw.line.me/products/322525195"
     },
     {
-      "id": 322612636,
+      "id": 322564508,
+      "name": "Happy New Year【7-ELEVEN】 日本靜岡濃抹茶拿鐵(大冰)(1杯$50/1組$150，最低購買3杯)",
+      "brand": "7-ELEVEN",
+      "image": "https://lcp-prod-obs.line-scdn.net/0hUZ4HObpaCnUJMRcENcd1IlhsBgQ6QA59YEkXSC15KBlABDFaXg87dU9wB0Z5WTZ8SV8VTFwyLxpECSZRXlckdlt0Bhl2BDNVVVMtWEx3KDBUXR1GNBE",
+      "sale_price": 75,
+      "discount_price": 50,
+      "display_price": "$50",
+      "display_original": "$75",
+      "status": "SALE",
+      "url": "https://giftshop-tw.line.me/products/322564508"
+    },
+    {
+      "id": 322605771,
       "name": "[限時兌換1+1]【肯德基】原味蛋撻禮盒 好禮即享券",
       "brand": "肯德基",
-      "image": "https://lcp-prod-obs.line-scdn.net/0hPZFONHtxD3V7NhIXcq5wIihrAwRIRwt9Ek4SSF9zLg4MByAhIBETajl1LzMITzdRLBshdR9wLh09BylFJwwVdl9_AiNSXzR_LBk8Txw2Lh4mQDN_HVg8Yw",
+      "image": "https://lcp-prod-obs.line-scdn.net/0hGP4OlqTRGH8JNgUdBApnKFhrFA46Rxx3YE4FQi02OSltWA1PYBMHcFt2FgRYByR2SVgHRlw1PRBEDjRbXlA2fFtzFRR5BiB1a1QHUkg3OjpUWg9MNBY",
       "sale_price": 294,
       "discount_price": 294,
       "display_price": "$294",
       "display_original": "$294",
       "status": "SALE",
-      "url": "https://giftshop-tw.line.me/products/322612636"
+      "url": "https://giftshop-tw.line.me/products/322605771"
     },
     {
       "id": 322423134,
