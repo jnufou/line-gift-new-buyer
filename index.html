@@ -70,7 +70,7 @@
   </section>
 
   <section>
-    <h2>優惠券適用商品</h2>
+    <h2>優惠券適用商品（只顯示 $100）</h2>
     <div id="couponProducts"><p class="sub">載入中…</p></div>
   </section>
 
@@ -106,7 +106,7 @@ function productCard(it){
       <div class="brand">${esc(it.brand || "")}</div>
       <div class="name">${esc(it.name || "")}</div>
       <div class="price"><b>${esc(it.display_price || ("$" + (it.discount_price ?? "")))}</b>${it.display_original && it.display_original !== it.display_price ? `<span class="orig">${esc(it.display_original)}</span>` : ""}</div>
-      <div>${stockHtml(it)}</div>
+      ${typeof it.stock === "number" || it.error ? `<div>${stockHtml(it)}</div>` : (it.status === "OUTOFSTOCK" ? `<div><span class="soldout">已售完</span></div>` : "")}
       ${it.sale_end ? `<div class="meta">販售至 ${esc(it.sale_end)}</div>` : ""}
       <div class="links"><a href="${esc(it.url)}" target="_blank" rel="noopener">開啟商品頁</a></div>
     </div>
@@ -159,8 +159,22 @@ function render(d){
   if (cp.error) {
     $("couponProducts").innerHTML = `<p class="err">適用商品查詢失敗</p>`;
   } else {
-    const items = cp.items || [];
-    $("couponProducts").innerHTML = `<p class="sub">共 ${fmt(cp.total)} 件可用券，以下為活動頁第一頁 ${items.length} 件：</p>` + items.map(productCard).join("");
+    const items = (cp.items || []).filter(it => {
+      const p = typeof it.discount_price === "number" ? it.discount_price : it.sale_price;
+      return typeof p === "number" && p === 100;
+    });
+    const shown = items.slice(0, 30);
+    $("couponProducts").innerHTML =
+      `<p class="sub">共 ${fmt(cp.total)} 件可用券，只顯示 $100 的 ${items.length} 件：</p>`
+      + shown.map(productCard).join("")
+      + (items.length > shown.length
+          ? `<div id="cpMore"></div><button type="button" id="cpAllBtn">顯示全部 ${items.length} 件</button>`
+          : "");
+    const allBtn = $("cpAllBtn");
+    if (allBtn) allBtn.addEventListener("click", () => {
+      $("cpMore").innerHTML = items.slice(30).map(productCard).join("");
+      allBtn.remove();
+    });
   }
 
   const pop = d.popular_top5 || [];
