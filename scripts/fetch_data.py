@@ -36,6 +36,18 @@ SCHEDULE_SLUGS = [
     "mos_burger", "mos_breakfast", "mos_coffee",
     "kfc_chicken", "kfc_burger", "kfc_breakfast", "kfc_eggtart",
     "hilife_coffee", "hilife_breakfast", "okmart_coffee",
+    # 2026-09 檔期出現 1dollar+品項 命名（1dollarcafe/1dollarmilktea），一併偵查。
+    "7-11_1dollarcafe", "7-11_1dollarmilktea", "7-11_1dollarcoffee",
+    "7-11_1dollarlatte", "7-11_1dollaramericano", "7-11_1dollartea",
+    "7-11_1dollarbreakfast", "7-11_1dollaricecream",
+    "family_1dollarcafe", "family_1dollarmilktea", "family_1dollarcoffee",
+    "family_1dollaricecream", "family_1dollarlatte",
+    "McDonalds_1dollarburger", "McDonalds_1dollarmcmuffin",
+    "McDonalds_1dollarcoffee", "McDonalds_1dollarfries",
+    # 2026-07/08 檔期出現 wootea_drinks、KFC_Eggtart，一併偵查。
+    "wootea_drinks", "wootea_tea", "wootea_milktea",
+    "KFC_Eggtart", "KFC_chicken", "KFC_burger",
+    "7-11_drinks", "family_drinks",
 ]
 
 # 已逐頁核對的檔期（2026-12-11）。偵查失敗時作為後備，偵查成功時以頁面為準。
@@ -312,24 +324,45 @@ def main():
             "brand_id": policy.get("brandId"),
         }
 
-    coupon_products = {"total": None, "items": []}
+    coupon_products = {"total": None, "items": [], "price_min": 100, "price_max": 100}
     if coupon:
-        params = {"page": 1, "pageSize": 9}
+        base_params = {}
         trt = coupon["target_range_type"]
         if trt == "COLLECTION" and coupon["collection_id"]:
-            params["couponCollectionId"] = coupon["collection_id"]
+            base_params["couponCollectionId"] = coupon["collection_id"]
         elif trt in ("BRAND", "MULTI_BRAND"):
             bid = coupon["brand_id"]
             if not bid:
                 brands = detail.get("conditionBrands") or []
                 bid = brands[0].get("brandId") if brands else None
             if bid:
-                params["brandId"] = bid
-        qs = "&".join(f"{k}={v}" for k, v in params.items())
+                base_params["brandId"] = bid
         try:
-            more = fetch_json(f"{BASE}/api/promotions/new-buyer/more?{qs}").get("result") or {}
-            coupon_products["total"] = more.get("totalElements")
-            coupon_products["items"] = [slim(p) for p in (more.get("content") or [])]
+            # 抓全部適用商品，只保留 $100 商品（Lin 2026-12-15 指定）。
+            all_items = []
+            page = 1
+            while True:
+                params = dict(base_params, page=page, pageSize=100)
+                qs = "&".join(f"{k}={v}" for k, v in params.items())
+                more = fetch_json(f"{BASE}/api/promotions/new-buyer/more?{qs}").get("result") or {}
+                if page == 1:
+                    coupon_products["total"] = more.get("totalElements")
+                content = more.get("content") or []
+                all_items.extend(content)
+                total_pages = more.get("totalPages")
+                if not content or (isinstance(total_pages, int) and page >= total_pages):
+                    break
+                page += 1
+                if page > 30:
+                    break
+            def price_of(p):
+                v = p.get("discountPrice")
+                return v if isinstance(v, (int, float)) else p.get("salePrice")
+            picked = [p for p in all_items
+                      if isinstance(price_of(p), (int, float)) and price_of(p) == 100]
+            picked.sort(key=price_of)
+            coupon_products["filtered_total"] = len(picked)
+            coupon_products["items"] = [slim(p, with_stock=False) for p in picked]
         except Exception as e:
             coupon_products["error"] = str(e)
 
