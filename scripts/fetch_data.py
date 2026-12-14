@@ -324,7 +324,8 @@ def main():
             "brand_id": policy.get("brandId"),
         }
 
-    coupon_products = {"total": None, "items": [], "price_min": 100, "price_max": 100}
+    threshold = coupon.get("min_order") if coupon else None
+    coupon_products = {"total": None, "items": [], "price_min": threshold, "price_max": threshold}
     if coupon:
         base_params = {}
         trt = coupon["target_range_type"]
@@ -338,7 +339,8 @@ def main():
             if bid:
                 base_params["brandId"] = bid
         try:
-            # 抓全部適用商品，只保留 $100 商品（Lin 2026-12-15 指定）。
+            # 抓全部適用商品，只保留價格剛好等於券最低消費門檻的商品
+            # （如 $90 券滿 $100 → 只留 $100；門檻變 $110 → 只留 $110，Lin 2026-12-15 指定）。
             all_items = []
             page = 1
             while True:
@@ -359,7 +361,7 @@ def main():
                 v = p.get("discountPrice")
                 return v if isinstance(v, (int, float)) else p.get("salePrice")
             picked = [p for p in all_items
-                      if isinstance(price_of(p), (int, float)) and price_of(p) == 100]
+                      if isinstance(price_of(p), (int, float)) and threshold and price_of(p) == threshold]
             picked.sort(key=price_of)
             coupon_products["filtered_total"] = len(picked)
             coupon_products["items"] = [slim(p, with_stock=False) for p in picked]
