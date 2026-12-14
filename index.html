@@ -70,7 +70,7 @@
   </section>
 
   <section>
-    <h2>優惠券適用商品（只顯示 $100）</h2>
+    <h2 id="cpTitle">優惠券適用商品</h2>
     <div id="couponProducts"><p class="sub">載入中…</p></div>
   </section>
 
@@ -155,13 +155,16 @@ function render(d){
   if (cp.error) {
     $("couponProducts").innerHTML = `<p class="err">適用商品查詢失敗</p>`;
   } else {
-    const items = (cp.items || []).filter(it => {
+    const threshold = typeof cp.price_min === "number" ? cp.price_min
+      : (c && typeof c.min_order === "number" ? c.min_order : null);
+    $("cpTitle").textContent = threshold ? `優惠券適用商品（只顯示 $${threshold}）` : "優惠券適用商品";
+    const items = threshold ? (cp.items || []).filter(it => {
       const p = typeof it.discount_price === "number" ? it.discount_price : it.sale_price;
-      return typeof p === "number" && p === 100;
-    });
+      return p === threshold;
+    }) : [];
     const shown = items.slice(0, 30);
     $("couponProducts").innerHTML =
-      `<p class="sub">共 ${fmt(cp.total)} 件可用券，只顯示 $100 的 ${items.length} 件：</p>`
+      `<p class="sub">共 ${fmt(cp.total)} 件可用券，只顯示 $${threshold} 的 ${items.length} 件：</p>`
       + shown.map(productCard).join("")
       + (items.length > shown.length
           ? `<div id="cpMore"></div><button type="button" id="cpAllBtn">顯示全部 ${items.length} 件</button>`
