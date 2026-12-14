@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LINE 禮物新客/1元日報</title>
-<meta name="description" content="LINE 禮物新客活動：1 元體驗商品剩餘庫存、新客優惠券剩餘張數、適用商品與人氣排行，每 15 分鐘自動更新。">
+<meta name="description" content="LINE 禮物新客活動：1 元體驗商品剩餘庫存、新客優惠券剩餘張數、適用商品，每 15 分鐘自動更新。">
 <style>
   :root{--green:#06C755;--pink:#E91E63;--ink:#1a1a1a;--muted:#666;--line:#e5e5e5;--bg:#f6f7f6;--card:#fff;--red:#d32f2f}
   *{box-sizing:border-box}
@@ -45,7 +45,7 @@
 <div class="wrap">
   <header>
     <h1>LINE 禮物新客/1元日報</h1>
-    <div class="sub">1 元體驗商品剩餘庫存・新客優惠券剩餘張數・適用商品・人氣排行<br>
+    <div class="sub">1 元體驗商品剩餘庫存・新客優惠券剩餘張數・適用商品<br>
     資料時間：<span id="checkedAt">載入中…</span>（Asia/Taipei）<span class="badge">每 15 分鐘自動更新</span></div>
     <div class="row">
       <button id="refreshBtn" type="button">更新</button>
@@ -74,10 +74,6 @@
     <div id="couponProducts"><p class="sub">載入中…</p></div>
   </section>
 
-  <section>
-    <h2>人氣排行前 5</h2>
-    <div id="popular"><p class="sub">載入中…</p></div>
-  </section>
 
   <footer>
     資料來源：LINE 禮物公開活動頁與商品頁，活動檔期、資格與庫存以官方頁面為準。<br>
@@ -177,10 +173,6 @@ function render(d){
     });
   }
 
-  const pop = d.popular_top5 || [];
-  $("popular").innerHTML = pop.length
-    ? `<ol class="pop">${pop.map(it => `<li><a href="${esc(it.url)}" target="_blank" rel="noopener">${esc(it.name || "")}</a> <span class="meta">${esc(it.display_price || "")}</span></li>`).join("")}</ol>`
-    : `<p class="sub">暫無排行資料。</p>`;
 }
 
 async function load(manual){
