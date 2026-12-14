@@ -382,7 +382,6 @@ def main():
         "dollar_products": dollar,
         "coupon": coupon,
         "coupon_products": coupon_products,
-        "popular_top5": [slim(p, with_stock=False) for p in (result.get("popularProducts") or [])[:5]],
     }
     OUT.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"wrote {OUT} at {snapshot['checked_at']}")
