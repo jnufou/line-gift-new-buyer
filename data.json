@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "checked_at": "2026-12-15 01:00:46",
+  "checked_at": "2026-12-15 01:01:16",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
@@ -98,12 +98,12 @@
       "display_original": "$45",
       "status": "SALE",
       "url": "https://giftshop-tw.line.me/products/322609975",
-      "stock": 2949,
+      "stock": 2959,
       "sale_start": "2026-12-01 00:00",
       "sale_end": "2026-12-31 23:59",
       "view_count": 231621,
       "total": 9400,
-      "sold": 6451,
+      "sold": 6441,
       "campaign_slug": "202612_7-11_breakfast"
     }
   ],
@@ -114,9 +114,9 @@
     "discount_amount": 90.0,
     "discount_rate": null,
     "min_order": 100,
-    "issued": 413,
+    "issued": 416,
     "max_issue": 5000,
-    "remaining": 4587,
+    "remaining": 4584,
     "limit_per_id": 1,
     "issue_start": "2026-12-15 00:00",
     "issue_end": "2026-12-15 23:29",
@@ -504,67 +504,5 @@
     "price_min": 100,
     "price_max": 100,
     "filtered_total": 31
-  },
-  "popular_top5": [
-    {
-      "id": 322525195,
-      "name": "【星巴克】生日星願 甜蜜任選",
-      "brand": "星巴克",
-      "image": "https://lcp-prod-obs.line-scdn.net/0hFG0RrXGdGWgNKwU9MOZmP1x2FRk-Wh1gZFMEVSljOD1HUw1YSg0EeHVvFAdbRyVhTUUGUVgoPAdAEzVMWk03a19pO1pXGCBISgQ-RUxtLBNQRw5bMAs",
-      "sale_price": 260,
-      "discount_price": 250,
-      "display_price": "$250",
-      "display_original": "$260",
-      "status": "SALE",
-      "url": "https://giftshop-tw.line.me/products/322525195"
-    },
-    {
-      "id": 322564508,
-      "name": "Happy New Year【7-ELEVEN】 日本靜岡濃抹茶拿鐵(大冰)(1杯$50/1組$150，最低購買3杯)",
-      "brand": "7-ELEVEN",
-      "image": "https://lcp-prod-obs.line-scdn.net/0hUZ4HObpaCnUJMRcENcd1IlhsBgQ6QA59YEkXSC15KBlABDFaXg87dU9wB0Z5WTZ8SV8VTFwyLxpECSZRXlckdlt0Bhl2BDNVVVMtWEx3KDBUXR1GNBE",
-      "sale_price": 75,
-      "discount_price": 50,
-      "display_price": "$50",
-      "display_original": "$75",
-      "status": "SALE",
-      "url": "https://giftshop-tw.line.me/products/322564508"
-    },
-    {
-      "id": 322605771,
-      "name": "[限時兌換1+1]【肯德基】原味蛋撻禮盒 好禮即享券",
-      "brand": "肯德基",
-      "image": "https://lcp-prod-obs.line-scdn.net/0hGP4OlqTRGH8JNgUdBApnKFhrFA46Rxx3YE4FQi02OSltWA1PYBMHcFt2FgRYByR2SVgHRlw1PRBEDjRbXlA2fFtzFRR5BiB1a1QHUkg3OjpUWg9MNBY",
-      "sale_price": 294,
-      "discount_price": 294,
-      "display_price": "$294",
-      "display_original": "$294",
-      "status": "SALE",
-      "url": "https://giftshop-tw.line.me/products/322605771"
-    },
-    {
-      "id": 322423134,
-      "name": "【星巴克】175元星享飲料券",
-      "brand": "星巴克",
-      "image": "https://lcp-prod-obs.line-scdn.net/0hAR1T291HHn0MLQE0iuRhKlxwEgw_XBp1ZVUDQCguPzRRHyZwQxMuGG8tEwZBQQtgMAsDbkFxFTghRyJ0VEMtfXcsKytzHAkoeQAtGVZyPD9KXDhOQA",
-      "sale_price": 175,
-      "discount_price": 160,
-      "display_price": "$160",
-      "display_original": "$175",
-      "status": "SALE",
-      "url": "https://giftshop-tw.line.me/products/322423134"
-    },
-    {
-      "id": 321948720,
-      "name": "3日內出貨【金山紅】 十二星座專屬生日盒 🎉射手座生日快樂｜星座專屬乳酪蛋糕組合(3入) ｜乳酪蛋糕/禮盒/星座限定",
-      "brand": "金山紅",
-      "image": "https://lcp-prod-obs.line-scdn.net/0hktjJg_gqNFtXMyk4XuxLDARuOCpkQjBTPkspZnN2FR0FAxh7NVArPhluFB4BSAx_AB4aWzN1FTMRAhJrCwkuWHN6OQ1_Sw14OVYrWzAyOjcoRQhRMV0HTQ",
-      "sale_price": 430,
-      "discount_price": 430,
-      "display_price": "$430",
-      "display_original": "$430",
-      "status": "SALE",
-      "url": "https://giftshop-tw.line.me/products/321948720"
-    }
-  ]
+  }
 }
