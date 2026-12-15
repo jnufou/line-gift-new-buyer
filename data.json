@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "checked_at": "2026-12-15 22:45:46",
+  "checked_at": "2026-12-15 23:00:57",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
@@ -98,12 +98,12 @@
       "display_original": "$45",
       "status": "SALE",
       "url": "https://giftshop-tw.line.me/products/322609975",
-      "stock": 2251,
+      "stock": 2243,
       "sale_start": "2026-12-01 00:00",
       "sale_end": "2026-12-31 23:59",
       "view_count": 246131,
       "total": 9400,
-      "sold": 7149,
+      "sold": 7157,
       "campaign_slug": "202612_7-11_breakfast"
     }
   ],
@@ -114,9 +114,9 @@
     "discount_amount": 90.0,
     "discount_rate": null,
     "min_order": 100,
-    "issued": 3493,
+    "issued": 3512,
     "max_issue": 5000,
-    "remaining": 1507,
+    "remaining": 1488,
     "limit_per_id": 1,
     "issue_start": "2026-12-15 00:00",
     "issue_end": "2026-12-15 23:29",
