@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "checked_at": "2026-12-17 03:00:43",
+  "checked_at": "2026-12-17 03:15:42",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
@@ -98,12 +98,12 @@
       "display_original": "$45",
       "status": "SALE",
       "url": "https://giftshop-tw.line.me/products/322609975",
-      "stock": 1626,
+      "stock": 1625,
       "sale_start": "2026-12-01 00:00",
       "sale_end": "2026-12-31 23:59",
       "view_count": 256456,
       "total": 9400,
-      "sold": 7774,
+      "sold": 7775,
       "campaign_slug": "202612_7-11_breakfast"
     }
   ],
@@ -114,9 +114,9 @@
     "discount_amount": 90.0,
     "discount_rate": null,
     "min_order": 100,
-    "issued": 189,
+    "issued": 194,
     "max_issue": 5000,
-    "remaining": 4811,
+    "remaining": 4806,
     "limit_per_id": 1,
     "issue_start": "2026-12-17 00:00",
     "issue_end": "2026-12-17 23:29",
@@ -141,18 +141,6 @@
         "url": "https://giftshop-tw.line.me/products/322187154"
       },
       {
-        "id": 321669253,
-        "name": "【萬家福/樂家康】100元好禮即享券(本券無法存入錢包中使用)(一次抵用型)",
-        "brand": "萬家福/樂家康",
-        "image": "https://lcp-prod-obs.line-scdn.net/0hMj6MK1bwEkULNA5haAJtElhpHjQ4RRZNYkwPeC9xMClzWgYQPxcORllzJylaASpxXBk8RW9yMy1NBTR1Vw4IRi99HwBwTQZlahoPIVJ_JxBWQi5PbVohUw",
-        "sale_price": 100,
-        "discount_price": 100,
-        "display_price": "$100",
-        "display_original": "$100",
-        "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/321669253"
-      },
-      {
         "id": 322176107,
         "name": "【統一集團通用】100元 7-ELEVEN數位商品禮券 喜客券(輸入序號後．可分次使用)",
         "brand": "統一集團通用禮券",
@@ -163,6 +151,18 @@
         "display_original": "$100",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322176107"
+      },
+      {
+        "id": 321669253,
+        "name": "【萬家福/樂家康】100元好禮即享券(本券無法存入錢包中使用)(一次抵用型)",
+        "brand": "萬家福/樂家康",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hMj6MK1bwEkULNA5haAJtElhpHjQ4RRZNYkwPeC9xMClzWgYQPxcORllzJylaASpxXBk8RW9yMy1NBTR1Vw4IRi99HwBwTQZlahoPIVJ_JxBWQi5PbVohUw",
+        "sale_price": 100,
+        "discount_price": 100,
+        "display_price": "$100",
+        "display_original": "$100",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/321669253"
       },
       {
         "id": 322423125,
@@ -249,30 +249,6 @@
         "url": "https://giftshop-tw.line.me/products/322560327"
       },
       {
-        "id": 321740003,
-        "name": "【EZTABLE】 100元美食金好禮即享券(一次抵用型)",
-        "brand": "EZTABLE",
-        "image": "https://lcp-prod-obs.line-scdn.net/0hmPg0xZVRMn9aSSFq0Y9NKAsUPg5pODZ3MzEvQn5JPjYXfR5iPC4WYBgUPioiJQ52GictRg9KFxAXcR5bDS8cfAgRPhQAOQp2FXQtUgAQEDoHJSVMZ2k",
-        "sale_price": 100,
-        "discount_price": 100,
-        "display_price": "$100",
-        "display_original": "$100",
-        "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/321740003"
-      },
-      {
-        "id": 322164957,
-        "name": "【丁丁藥局】100元 喜客券",
-        "brand": "丁丁藥局",
-        "image": "https://lcp-prod-obs.line-scdn.net/0hAovqOo2pHkBLCA_bPIBhFxhVEjF4eRpIInADfW9NPBYvOCVwJWouUxYMKDs8cAx0HCUwQC9OPygNOThwFzIEQ29BK3IVfDFJBDcteRIIPwY0fiJKLWYtVg",
-        "sale_price": 100,
-        "discount_price": 100,
-        "display_price": "$100",
-        "display_original": "$100",
-        "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/322164957"
-      },
-      {
         "id": 322165017,
         "name": "【爭鮮餐飲】100元喜客券",
         "brand": "爭鮮迴轉壽司",
@@ -295,6 +271,30 @@
         "display_original": "$100",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/321669789"
+      },
+      {
+        "id": 321740003,
+        "name": "【EZTABLE】 100元美食金好禮即享券(一次抵用型)",
+        "brand": "EZTABLE",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hmPg0xZVRMn9aSSFq0Y9NKAsUPg5pODZ3MzEvQn5JPjYXfR5iPC4WYBgUPioiJQ52GictRg9KFxAXcR5bDS8cfAgRPhQAOQp2FXQtUgAQEDoHJSVMZ2k",
+        "sale_price": 100,
+        "discount_price": 100,
+        "display_price": "$100",
+        "display_original": "$100",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/321740003"
+      },
+      {
+        "id": 322164957,
+        "name": "【丁丁藥局】100元 喜客券",
+        "brand": "丁丁藥局",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hAovqOo2pHkBLCA_bPIBhFxhVEjF4eRpIInADfW9NPBYvOCVwJWouUxYMKDs8cAx0HCUwQC9OPygNOThwFzIEQ29BK3IVfDFJBDcteRIIPwY0fiJKLWYtVg",
+        "sale_price": 100,
+        "discount_price": 100,
+        "display_price": "$100",
+        "display_original": "$100",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322164957"
       },
       {
         "id": 322165009,
