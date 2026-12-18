@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "checked_at": "2026-12-19 03:00:50",
+  "checked_at": "2026-12-19 03:15:42",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
@@ -111,9 +111,9 @@
     "discount_amount": 90.0,
     "discount_rate": null,
     "min_order": 100,
-    "issued": 2061,
+    "issued": 2065,
     "max_issue": 15000,
-    "remaining": 12939,
+    "remaining": 12935,
     "limit_per_id": 1,
     "issue_start": "2026-12-18 00:00",
     "issue_end": "2026-12-20 21:59",
@@ -138,18 +138,6 @@
         "url": "https://giftshop-tw.line.me/products/322187154"
       },
       {
-        "id": 322176107,
-        "name": "【統一集團通用】100元 7-ELEVEN數位商品禮券 喜客券(輸入序號後．可分次使用)",
-        "brand": "統一集團通用禮券",
-        "image": "https://lcp-prod-obs.line-scdn.net/0h0M-XD9oSb2IQIX-Sf2gQNUN8YxMjUGtqeVlyXzRkTQ41SkNvWxtzclEjZDdgTFR8RwxBYnRnTgpWEElSTBt1YTRoWjdGT3hCbQJeYklqTlFvV1Nodk9cdA",
-        "sale_price": 100,
-        "discount_price": 100,
-        "display_price": "$100",
-        "display_original": "$100",
-        "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/322176107"
-      },
-      {
         "id": 321669253,
         "name": "【萬家福/樂家康】100元好禮即享券(本券無法存入錢包中使用)(一次抵用型)",
         "brand": "萬家福/樂家康",
@@ -160,6 +148,18 @@
         "display_original": "$100",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/321669253"
+      },
+      {
+        "id": 322176107,
+        "name": "【統一集團通用】100元 7-ELEVEN數位商品禮券 喜客券(輸入序號後．可分次使用)",
+        "brand": "統一集團通用禮券",
+        "image": "https://lcp-prod-obs.line-scdn.net/0h0M-XD9oSb2IQIX-Sf2gQNUN8YxMjUGtqeVlyXzRkTQ41SkNvWxtzclEjZDdgTFR8RwxBYnRnTgpWEElSTBt1YTRoWjdGT3hCbQJeYklqTlFvV1Nodk9cdA",
+        "sale_price": 100,
+        "discount_price": 100,
+        "display_price": "$100",
+        "display_original": "$100",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322176107"
       },
       {
         "id": 321821401,
@@ -198,6 +198,18 @@
         "url": "https://giftshop-tw.line.me/products/322608786"
       },
       {
+        "id": 322619712,
+        "name": "【星巴克】110元星享飲料券",
+        "brand": "星巴克",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hb2_D-g05PR1iPSjafE9CSjNgMWxRTDkVC0UgIEZ0MEsKDCkABFkOHRJ6M1swVAEUIlMiJDc-GHIvBSkpNVsTHjM4HUgoUBEUIhAaMDhgH1g_USouXx0",
+        "sale_price": 110,
+        "discount_price": 100,
+        "display_price": "$100",
+        "display_original": "$110",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322619712"
+      },
+      {
         "id": 322594480,
         "name": "愛不孤單禮 限時兌換1+1【7-ELEVEN】 熱精品美式(大)",
         "brand": "7-ELEVEN",
@@ -208,18 +220,6 @@
         "display_original": "$100",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322594480"
-      },
-      {
-        "id": 322560327,
-        "name": "【Uber Eats】100元抵用券好禮即享券(一次抵用券)",
-        "brand": "Uber/UberEats",
-        "image": "https://lcp-prod-obs.line-scdn.net/0hr5Awpw5cLRp8DjO8PXdSTS1TIWtPfykSFXYwJ1hFI18udzlPJzUKGlAPD2EiZBETPGAyIykNCHUxNgE-K2gDGS5PDUMheBUXJGwKNzpVGGEhYjopQS4",
-        "sale_price": 100,
-        "discount_price": 100,
-        "display_price": "$100",
-        "display_original": "$100",
-        "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/322560327"
       },
       {
         "id": 321392436,
@@ -234,6 +234,18 @@
         "url": "https://giftshop-tw.line.me/products/321392436"
       },
       {
+        "id": 322560327,
+        "name": "【Uber Eats】100元抵用券好禮即享券(一次抵用券)",
+        "brand": "Uber/UberEats",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hr5Awpw5cLRp8DjO8PXdSTS1TIWtPfykSFXYwJ1hFI18udzlPJzUKGlAPD2EiZBETPGAyIykNCHUxNgE-K2gDGS5PDUMheBUXJGwKNzpVGGEhYjopQS4",
+        "sale_price": 100,
+        "discount_price": 100,
+        "display_price": "$100",
+        "display_original": "$100",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322560327"
+      },
+      {
         "id": 321669789,
         "name": "【遠東百貨】100元好禮即享券(一次抵用券)",
         "brand": "遠東百貨",
@@ -246,18 +258,6 @@
         "url": "https://giftshop-tw.line.me/products/321669789"
       },
       {
-        "id": 322165017,
-        "name": "【爭鮮餐飲】100元喜客券",
-        "brand": "爭鮮迴轉壽司",
-        "image": "https://lcp-prod-obs.line-scdn.net/0hvsRiutdyKVxvEDgkf2JWCzxNJS1cYS1UBmg0YUtVCwpCez1zJ3Q2TB9TCzALaTtoOD0HXAtWCDQpIQ9sMyozX0tZHDc9YjtvBXIOOQhbHwkyZhVWCX4aSg",
-        "sale_price": 100,
-        "discount_price": 100,
-        "display_price": "$100",
-        "display_original": "$100",
-        "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/322165017"
-      },
-      {
         "id": 321867404,
         "name": "【POYA寶雅】100元好禮即享券(一次抵用型)",
         "brand": "寶雅POYA",
@@ -268,6 +268,18 @@
         "display_original": "$100",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/321867404"
+      },
+      {
+        "id": 322165017,
+        "name": "【爭鮮餐飲】100元喜客券",
+        "brand": "爭鮮迴轉壽司",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hvsRiutdyKVxvEDgkf2JWCzxNJS1cYS1UBmg0YUtVCwpCez1zJ3Q2TB9TCzALaTtoOD0HXAtWCDQpIQ9sMyozX0tZHDc9YjtvBXIOOQhbHwkyZhVWCX4aSg",
+        "sale_price": 100,
+        "discount_price": 100,
+        "display_price": "$100",
+        "display_original": "$100",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322165017"
       },
       {
         "id": 321740003,
@@ -294,30 +306,6 @@
         "url": "https://giftshop-tw.line.me/products/322165009"
       },
       {
-        "id": 322586173,
-        "name": "【速邁樂Smile】汽油100元加油金 喜客券",
-        "brand": "速邁樂",
-        "image": "https://lcp-prod-obs.line-scdn.net/0h0eSt4RNDb0puDXP8-qEQHT9QYztdfGtCB3Vyd0oOZCUkPXp1MmpySSxNZCY3e1NDLmNwczsOSiUjNUNuOWtBSTxIWRxLZld6AC1cWShOWjEzYXh5Uy0",
-        "sale_price": 100,
-        "discount_price": 100,
-        "display_price": "$100",
-        "display_original": "$100",
-        "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/322586173"
-      },
-      {
-        "id": 322619712,
-        "name": "【星巴克】110元星享飲料券",
-        "brand": "星巴克",
-        "image": "https://lcp-prod-obs.line-scdn.net/0hb2_D-g05PR1iPSjafE9CSjNgMWxRTDkVC0UgIEZ0MEsKDCkABFkOHRJ6M1swVAEUIlMiJDc-GHIvBSkpNVsTHjM4HUgoUBEUIhAaMDhgH1g_USouXx0",
-        "sale_price": 110,
-        "discount_price": 100,
-        "display_price": "$100",
-        "display_original": "$110",
-        "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/322619712"
-      },
-      {
         "id": 322606227,
         "name": "【合點壽司】100元好禮即享券(一次抵用型)",
         "brand": "合點壽司",
@@ -328,6 +316,18 @@
         "display_original": "$100",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322606227"
+      },
+      {
+        "id": 322586173,
+        "name": "【速邁樂Smile】汽油100元加油金 喜客券",
+        "brand": "速邁樂",
+        "image": "https://lcp-prod-obs.line-scdn.net/0h0eSt4RNDb0puDXP8-qEQHT9QYztdfGtCB3Vyd0oOZCUkPXp1MmpySSxNZCY3e1NDLmNwczsOSiUjNUNuOWtBSTxIWRxLZld6AC1cWShOWjEzYXh5Uy0",
+        "sale_price": 100,
+        "discount_price": 100,
+        "display_price": "$100",
+        "display_original": "$100",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322586173"
       },
       {
         "id": 322580957,
