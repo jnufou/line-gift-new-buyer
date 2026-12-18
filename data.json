@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "checked_at": "2026-12-19 00:00:41",
+  "checked_at": "2026-12-19 00:15:42",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
@@ -101,8 +101,7 @@
       "stock": 396,
       "sale_start": "2026-12-16 00:00",
       "sale_end": "2026-12-31 23:59",
-      "view_count": 14356,
-      "campaign_slug": "202612_1point"
+      "view_count": 14356
     }
   ],
   "coupon": {
@@ -112,9 +111,9 @@
     "discount_amount": 90.0,
     "discount_rate": null,
     "min_order": 100,
-    "issued": 1940,
+    "issued": 1963,
     "max_issue": 15000,
-    "remaining": 13060,
+    "remaining": 13037,
     "limit_per_id": 1,
     "issue_start": "2026-12-18 00:00",
     "issue_end": "2026-12-20 21:59",
