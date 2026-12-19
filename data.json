@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "checked_at": "2026-12-19 23:49:18",
+  "date": "2026-12-20",
+  "checked_at": "2026-12-20 00:00:41",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
@@ -14,7 +14,7 @@
         "url": "https://gift-shop.landpress.line.me/202612_family_icecream/",
         "source": "verified_2026-12-11",
         "status": "ended",
-        "days_until_start": -18
+        "days_until_start": -19
       },
       {
         "slug": "202612_7-11_breakfast",
@@ -24,7 +24,7 @@
         "url": "https://gift-shop.landpress.line.me/202612_7-11_breakfast/",
         "source": "verified_2026-12-11",
         "status": "ended",
-        "days_until_start": -14
+        "days_until_start": -15
       },
       {
         "slug": "202612_7-11_HotAmericano",
@@ -34,7 +34,7 @@
         "url": "https://gift-shop.landpress.line.me/202612_7-11_HotAmericano/",
         "source": "verified_2026-12-11",
         "status": "current",
-        "days_until_start": 0
+        "days_until_start": -1
       },
       {
         "slug": "202612_McDonalds_McMuffin",
@@ -44,7 +44,7 @@
         "url": "https://gift-shop.landpress.line.me/202612_McDonalds_McMuffin/",
         "source": "verified_2026-12-11",
         "status": "upcoming",
-        "days_until_start": 8
+        "days_until_start": 7
       },
       {
         "slug": "202701_7-11_coffee",
@@ -54,7 +54,7 @@
         "url": "https://gift-shop.landpress.line.me/202701_7-11_coffee/",
         "source": "verified_2026-12-11",
         "status": "upcoming",
-        "days_until_start": 13
+        "days_until_start": 12
       },
       {
         "slug": "202701_7-11_breakfast",
@@ -64,7 +64,7 @@
         "url": "https://gift-shop.landpress.line.me/202701_7-11_breakfast/",
         "source": "verified_2026-12-11",
         "status": "upcoming",
-        "days_until_start": 28
+        "days_until_start": 27
       }
     ],
     "gaps": [
@@ -82,7 +82,7 @@
       "url": "https://gift-shop.landpress.line.me/202612_McDonalds_McMuffin/",
       "source": "verified_2026-12-11",
       "status": "upcoming",
-      "days_until_start": 8
+      "days_until_start": 7
     },
     "eligibility_note": "新客資格以每期開始前從未成立任何訂單為準；買過任一期，後續各期即不符合新客資格。"
   },
@@ -98,12 +98,12 @@
       "display_original": "$45",
       "status": "SALE",
       "url": "https://giftshop-tw.line.me/products/322609979",
-      "stock": 3495,
+      "stock": 3489,
       "sale_start": "2026-12-01 00:00",
       "sale_end": "2026-12-31 23:59",
       "view_count": 1393,
       "total": 4000,
-      "sold": 505,
+      "sold": 511,
       "campaign_slug": "202612_7-11_HotAmericano",
       "source": "campaign_page"
     }
@@ -115,9 +115,9 @@
     "discount_amount": 90.0,
     "discount_rate": null,
     "min_order": 100,
-    "issued": 3385,
+    "issued": 3392,
     "max_issue": 15000,
-    "remaining": 11615,
+    "remaining": 11608,
     "limit_per_id": 1,
     "issue_start": "2026-12-18 00:00",
     "issue_end": "2026-12-20 21:59",
