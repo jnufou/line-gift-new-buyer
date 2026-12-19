@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "checked_at": "2026-12-19 08:20:40",
+  "checked_at": "2026-12-19 08:29:17",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
@@ -88,20 +88,24 @@
   },
   "dollar_products": [
     {
-      "id": 322615158,
-      "name": "[新客專屬心意]【麥當勞】大麥克+勁辣鷄腿堡+麥克鷄塊(6塊)+薯條(大)+可樂(中)x2好禮即享券",
-      "brand": "麥當勞",
-      "image": "https://lcp-prod-obs.line-scdn.net/0hshmL1ppxLEdQNTEgXkVTEABoIDZjRChPOU0xenR8DQF5XgBkDBUxIxJuIBEJWTlabBMxVB1pJwJ9XxBOCFsfR3VwDigaThdoFBUfIjxqDgUWRAp0HA",
-      "sale_price": 366,
-      "discount_price": 332,
-      "display_price": "$332",
-      "display_original": "$366",
+      "id": 322609979,
+      "name": "[新客限定1元體驗品]【7-ELEVEN】 7-ELEVEN CITY CAFE熱美式(大)",
+      "brand": null,
+      "image": "https://lcp-prod-obs.line-scdn.net/0hMY3mH1Q9EnYOFA7z-JttIV9JHgc9ZRZ-Z2wPSypfHiN6fSlWTSgOS0BPHBlIeC5_TnoNT1sXNxlDLD5SWXI8dVxRJx1TJAZ8ey0hZU9fMDNXeAVFMzQ",
+      "sale_price": null,
+      "discount_price": 1,
+      "display_price": "$1",
+      "display_original": "$45",
       "status": "SALE",
-      "url": "https://giftshop-tw.line.me/products/322615158",
-      "stock": 396,
-      "sale_start": "2026-12-16 00:00",
+      "url": "https://giftshop-tw.line.me/products/322609979",
+      "stock": 3909,
+      "sale_start": "2026-12-01 00:00",
       "sale_end": "2026-12-31 23:59",
-      "view_count": 14783
+      "view_count": 1393,
+      "total": 4000,
+      "sold": 91,
+      "campaign_slug": "202612_7-11_HotAmericano",
+      "source": "campaign_page"
     }
   ],
   "coupon": {
@@ -111,9 +115,9 @@
     "discount_amount": 90.0,
     "discount_rate": null,
     "min_order": 100,
-    "issued": 2168,
+    "issued": 2175,
     "max_issue": 15000,
-    "remaining": 12832,
+    "remaining": 12825,
     "limit_per_id": 1,
     "issue_start": "2026-12-18 00:00",
     "issue_end": "2026-12-20 21:59",
