@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "checked_at": "2026-12-19 13:29:50",
+  "checked_at": "2026-12-19 13:30:49",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
@@ -98,12 +98,12 @@
       "display_original": "$45",
       "status": "SALE",
       "url": "https://giftshop-tw.line.me/products/322609979",
-      "stock": 3742,
+      "stock": 3743,
       "sale_start": "2026-12-01 00:00",
       "sale_end": "2026-12-31 23:59",
       "view_count": 1393,
       "total": 4000,
-      "sold": 258,
+      "sold": 257,
       "campaign_slug": "202612_7-11_HotAmericano",
       "source": "campaign_page"
     }
