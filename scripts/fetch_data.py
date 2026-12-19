@@ -136,6 +136,10 @@ def product_stock(pid):
             "sale_start": ts_str(resolve(found.get("saleStartTimestamp"))),
             "sale_end": ts_str(resolve(found.get("saleEndTimestamp"))),
             "view_count": resolve(found.get("viewCount")),
+            "name": resolve(found.get("name")),
+            "display_discounted_price": resolve(found.get("displayDiscountedPrice")),
+            "display_price": resolve(found.get("displayPrice")),
+            "image": resolve(found.get("representativeImageUrl")),
         }
         text = " ".join(str(resolve(found.get(k)) or "") for k in
                         ("sellerSpecialComment", "description", "name"))
@@ -291,11 +295,43 @@ def load_schedule(now, extra_slugs=None):
     return discover_schedule(now, extra_slugs)
 
 
+def dollar_from_campaign(schedule):
+    """API 新客欄位切換延遲時，從當期官方活動頁找 1 元商品代碼補上。
+
+    2026-12-19 實測：活動頁已換熱美式、商品已在售，但 API 欄位仍掛
+    $332 麥當勞套餐券。只接受頁面商品代碼中售價 $1 的商品。
+    """
+    periods = (schedule or {}).get("periods") or []
+    current = next((p for p in periods if p.get("status") == "current"), None)
+    if not current:
+        return []
+    try:
+        html = fetch(f"{LANDPRESS}/{current['slug']}/", accept="text/html", retries=2)
+    except Exception:
+        return []
+    out = []
+    for pid in dict.fromkeys(int(x) for x in re.findall(r"322\d{6}", html)):
+        st = product_stock(pid)
+        if st.get("display_discounted_price") != "$1":
+            continue
+        out.append({
+            "id": pid, "name": st.get("name"), "brand": None,
+            "image": st.get("image"), "sale_price": None, "discount_price": 1,
+            "display_price": "$1", "display_original": st.get("display_price"),
+            "status": st.get("status"), "url": f"{BASE}/products/{pid}",
+            "stock": st.get("stock"), "sale_start": st.get("sale_start"),
+            "sale_end": st.get("sale_end"), "view_count": st.get("view_count"),
+            "total": st.get("total"), "sold": st.get("sold"),
+            "campaign_slug": current["slug"], "source": "campaign_page",
+        })
+    return out
+
+
 def main():
     now = datetime.now(TPE)
     result = fetch_json(f"{BASE}/api/promotions/new-buyer").get("result") or {}
 
-    dollar = [slim(p) for p in (result.get("specificUserFirstPurchaseProducts") or [])]
+    dollar = [slim(p) for p in (result.get("specificUserFirstPurchaseProducts") or []) if p.get("discountPrice") == 1]
 
     detail = result.get("firstPurchaseCouponPolicyDetail") or {}
     policy = detail.get("policy") or {}
@@ -374,6 +410,9 @@ def main():
     except Exception as e:
         schedule = {"checked_at": now.strftime("%Y-%m-%d %H:%M:%S"), "periods": [],
                     "gaps": [], "next_period": None, "error": str(e)}
+
+    if not dollar:
+        dollar = dollar_from_campaign(schedule)
 
     snapshot = {
         "date": now.strftime("%Y-%m-%d"),
