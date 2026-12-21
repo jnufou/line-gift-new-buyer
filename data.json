@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "checked_at": "2026-12-21 10:02:59",
+  "checked_at": "2026-12-21 10:23:07",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
@@ -90,22 +90,22 @@
     {
       "id": 322609979,
       "name": "[新客限定1元體驗品]【7-ELEVEN】 7-ELEVEN CITY CAFE熱美式(大)",
-      "brand": null,
+      "brand": "7-ELEVEN",
       "image": "https://lcp-prod-obs.line-scdn.net/0hMY3mH1Q9EnYOFA7z-JttIV9JHgc9ZRZ-Z2wPSypfHiN6fSlWTSgOS0BPHBlIeC5_TnoNT1sXNxlDLD5SWXI8dVxRJx1TJAZ8ey0hZU9fMDNXeAVFMzQ",
-      "sale_price": null,
+      "sale_price": 45,
       "discount_price": 1,
-      "display_price": "$1",
+      "display_price": "$45",
       "display_original": "$45",
       "status": "SALE",
       "url": "https://giftshop-tw.line.me/products/322609979",
-      "stock": 3256,
+      "stock": 3251,
       "sale_start": "2026-12-01 00:00",
       "sale_end": "2026-12-31 23:59",
       "view_count": 79165,
+      "display_discounted_price": "$1",
       "total": 4000,
-      "sold": 744,
-      "campaign_slug": "202612_7-11_HotAmericano",
-      "source": "campaign_page"
+      "sold": 749,
+      "campaign_slug": "202612_7-11_HotAmericano"
     }
   ],
   "coupon": {
@@ -115,9 +115,9 @@
     "discount_amount": 90.0,
     "discount_rate": null,
     "min_order": 100,
-    "issued": 1519,
+    "issued": 1552,
     "max_issue": 5000,
-    "remaining": 3481,
+    "remaining": 3448,
     "limit_per_id": 1,
     "issue_start": "2026-12-21 00:00",
     "issue_end": "2026-12-21 11:59",
