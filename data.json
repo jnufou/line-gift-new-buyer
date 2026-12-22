@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "checked_at": "2026-12-22 14:45:57",
+  "checked_at": "2026-12-22 15:00:43",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
@@ -98,13 +98,13 @@
       "display_original": "$45",
       "status": "SALE",
       "url": "https://giftshop-tw.line.me/products/322609979",
-      "stock": 2778,
+      "stock": 2770,
       "sale_start": "2026-12-01 00:00",
       "sale_end": "2026-12-31 23:59",
       "view_count": 97003,
       "display_discounted_price": "$1",
       "total": 4000,
-      "sold": 1222,
+      "sold": 1230,
       "campaign_slug": "202612_7-11_HotAmericano"
     }
   ],
@@ -115,9 +115,9 @@
     "discount_amount": 90.0,
     "discount_rate": null,
     "min_order": 100,
-    "issued": 1120,
+    "issued": 1147,
     "max_issue": 5000,
-    "remaining": 3880,
+    "remaining": 3853,
     "limit_per_id": 1,
     "issue_start": "2026-12-22 00:00",
     "issue_end": "2026-12-22 23:29",
@@ -127,7 +127,7 @@
     "brand_id": null
   },
   "coupon_products": {
-    "total": 689,
+    "total": 681,
     "items": [
       {
         "id": 322187154,
@@ -476,34 +476,10 @@
         "display_original": "$100",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322130455"
-      },
-      {
-        "id": 322055686,
-        "name": "【西雅圖極品咖啡】大杯調味冰茶 喜客券",
-        "brand": "西雅圖極品咖啡",
-        "image": "https://lcp-prod-obs.line-scdn.net/0hKYVbum6vFHZrGwbt87NrITpGGAdYahB-AmMJS08YGR0bdy98CiQJZgtGNkUPcyh_K3ULTz4YMRkmIzhSPH06dTlCHyMQKC1ZKHwkZTIeNjM2dwNFVjs",
-        "sale_price": 100,
-        "discount_price": 100,
-        "display_price": "$100",
-        "display_original": "$100",
-        "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/322055686"
-      },
-      {
-        "id": 322055677,
-        "name": "【西雅圖極品咖啡】中杯美式咖啡(兌換冰熱任選) 喜客券",
-        "brand": "西雅圖極品咖啡",
-        "image": "https://lcp-prod-obs.line-scdn.net/0hTb9mqZ1IC00EFBnWn4R0GlVJBzw3ZQ9FbWwWcCBRBSZdJTN-THIUKHsRBhhdbTdERHoUdFEXLiJJLCdpU3IlTlZNABh_JjB9Tzs6Xl0QKQhZeBx-OTQ",
-        "sale_price": 100,
-        "discount_price": 100,
-        "display_price": "$100",
-        "display_original": "$100",
-        "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/322055677"
       }
     ],
     "price_min": 100,
     "price_max": 100,
-    "filtered_total": 31
+    "filtered_total": 29
   }
 }
