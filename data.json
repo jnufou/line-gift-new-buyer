@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "checked_at": "2026-12-23 03:00:42",
+  "checked_at": "2026-12-23 03:15:53",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
@@ -115,9 +115,9 @@
     "discount_amount": 151.0,
     "discount_rate": null,
     "min_order": 168,
-    "issued": 234,
+    "issued": 237,
     "max_issue": 5000,
-    "remaining": 4766,
+    "remaining": 4763,
     "limit_per_id": 1,
     "issue_start": "2026-12-23 00:00",
     "issue_end": "2026-12-23 12:29",
@@ -154,18 +154,6 @@
         "url": "https://giftshop-tw.line.me/products/322515222"
       },
       {
-        "id": 322560315,
-        "name": "[支持你的路線]【Uber】 168元抵用券好禮即享券(一次抵用券)僅供搭乘使用",
-        "brand": "Uber/UberEats",
-        "image": "https://lcp-prod-obs.line-scdn.net/0hnodQmr2SMUBZKCJz3LZOFwh1PTFqWTVIMFAsfX1tPXMAHSRNDgUueiZjERYfWw1JGUYueQwrFC8UEB1kDk4fQwtwPyxxHB5dEhQCUwAtEwUERCZzZAg",
-        "sale_price": 168,
-        "discount_price": 168,
-        "display_price": "$168",
-        "display_original": "$168",
-        "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/322560315"
-      },
-      {
         "id": 322361627,
         "name": "超級喜歡【COLD STONE】經典冰淇淋(小)+原味脆餅+冰淇淋爆米花好禮即享券(酷聖石)",
         "brand": "酷聖石 COLD STONE",
@@ -176,6 +164,18 @@
         "display_original": "$220",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322361627"
+      },
+      {
+        "id": 322560315,
+        "name": "[支持你的路線]【Uber】 168元抵用券好禮即享券(一次抵用券)僅供搭乘使用",
+        "brand": "Uber/UberEats",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hnodQmr2SMUBZKCJz3LZOFwh1PTFqWTVIMFAsfX1tPXMAHSRNDgUueiZjERYfWw1JGUYueQwrFC8UEB1kDk4fQwtwPyxxHB5dEhQCUwAtEwUERCZzZAg",
+        "sale_price": 168,
+        "discount_price": 168,
+        "display_price": "$168",
+        "display_original": "$168",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322560315"
       },
       {
         "id": 322560343,
