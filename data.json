@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "checked_at": "2026-12-25 03:00:53",
+  "checked_at": "2026-12-25 03:15:45",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
@@ -98,13 +98,13 @@
       "display_original": "$45",
       "status": "SALE",
       "url": "https://giftshop-tw.line.me/products/322609979",
-      "stock": 649,
+      "stock": 643,
       "sale_start": "2026-12-01 00:00",
       "sale_end": "2026-12-31 23:59",
       "view_count": 375530,
       "display_discounted_price": "$1",
       "total": 4000,
-      "sold": 3351,
+      "sold": 3357,
       "campaign_slug": "202612_7-11_HotAmericano"
     }
   ],
@@ -115,9 +115,9 @@
     "discount_amount": 151.0,
     "discount_rate": null,
     "min_order": 168,
-    "issued": 1031,
+    "issued": 1055,
     "max_issue": 5000,
-    "remaining": 3969,
+    "remaining": 3945,
     "limit_per_id": 1,
     "issue_start": "2026-12-25 00:00",
     "issue_end": "2026-12-25 12:29",
@@ -166,18 +166,6 @@
         "url": "https://giftshop-tw.line.me/products/322453218"
       },
       {
-        "id": 322560315,
-        "name": "[支持你的路線]【Uber】 168元抵用券好禮即享券(一次抵用券)僅供搭乘使用",
-        "brand": "Uber/UberEats",
-        "image": "https://lcp-prod-obs.line-scdn.net/0hnodQmr2SMUBZKCJz3LZOFwh1PTFqWTVIMFAsfX1tPXMAHSRNDgUueiZjERYfWw1JGUYueQwrFC8UEB1kDk4fQwtwPyxxHB5dEhQCUwAtEwUERCZzZAg",
-        "sale_price": 168,
-        "discount_price": 168,
-        "display_price": "$168",
-        "display_original": "$168",
-        "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/322560315"
-      },
-      {
         "id": 322361627,
         "name": "超級喜歡【COLD STONE】經典冰淇淋(小)+原味脆餅+冰淇淋爆米花好禮即享券(酷聖石)",
         "brand": "酷聖石 COLD STONE",
@@ -202,6 +190,18 @@
         "url": "https://giftshop-tw.line.me/products/321952142"
       },
       {
+        "id": 322451473,
+        "name": "【雞湯大叔/雞湯桑/麵屋一燈/賴山嶼通用】168元好禮即享券(一次抵用型)",
+        "brand": "雞湯大叔",
+        "image": "https://lcp-prod-obs.line-scdn.net/0h8Miz3ZPPZ2JUA3tHfewYNQdeaxNncmNqPXt6X3BGRQkecXNSCyR9XxZfUjcgc19GAy5JYjBFRgoSMkFSCDl9YXBKaicsd3BoLi1XWA0CaiQrdVtoMm1UdA",
+        "sale_price": 168,
+        "discount_price": 168,
+        "display_price": "$168",
+        "display_original": "$168",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322451473"
+      },
+      {
         "id": 322560343,
         "name": "【Uber】168元抵用券好禮即享券(一次抵用券)僅供搭乘使用",
         "brand": "Uber/UberEats",
@@ -214,16 +214,16 @@
         "url": "https://giftshop-tw.line.me/products/322560343"
       },
       {
-        "id": 322451473,
-        "name": "【雞湯大叔/雞湯桑/麵屋一燈/賴山嶼通用】168元好禮即享券(一次抵用型)",
-        "brand": "雞湯大叔",
-        "image": "https://lcp-prod-obs.line-scdn.net/0h8Miz3ZPPZ2JUA3tHfewYNQdeaxNncmNqPXt6X3BGRQkecXNSCyR9XxZfUjcgc19GAy5JYjBFRgoSMkFSCDl9YXBKaicsd3BoLi1XWA0CaiQrdVtoMm1UdA",
+        "id": 322560315,
+        "name": "[支持你的路線]【Uber】 168元抵用券好禮即享券(一次抵用券)僅供搭乘使用",
+        "brand": "Uber/UberEats",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hnodQmr2SMUBZKCJz3LZOFwh1PTFqWTVIMFAsfX1tPXMAHSRNDgUueiZjERYfWw1JGUYueQwrFC8UEB1kDk4fQwtwPyxxHB5dEhQCUwAtEwUERCZzZAg",
         "sale_price": 168,
         "discount_price": 168,
         "display_price": "$168",
         "display_original": "$168",
         "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/322451473"
+        "url": "https://giftshop-tw.line.me/products/322560315"
       }
     ],
     "price_min": 168,
