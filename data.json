@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "checked_at": "2026-12-25 23:38:05",
+  "date": "2026-12-26",
+  "checked_at": "2026-12-26 00:00:42",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
@@ -14,7 +14,7 @@
         "url": "https://gift-shop.landpress.line.me/202612_family_icecream/",
         "source": "verified_2026-12-11",
         "status": "ended",
-        "days_until_start": -24
+        "days_until_start": -25
       },
       {
         "slug": "202612_7-11_breakfast",
@@ -24,7 +24,7 @@
         "url": "https://gift-shop.landpress.line.me/202612_7-11_breakfast/",
         "source": "verified_2026-12-11",
         "status": "ended",
-        "days_until_start": -20
+        "days_until_start": -21
       },
       {
         "slug": "202612_7-11_HotAmericano",
@@ -34,7 +34,7 @@
         "url": "https://gift-shop.landpress.line.me/202612_7-11_HotAmericano/",
         "source": "verified_2026-12-11",
         "status": "current",
-        "days_until_start": -6
+        "days_until_start": -7
       },
       {
         "slug": "202612_McDonalds_McMuffin",
@@ -44,7 +44,7 @@
         "url": "https://gift-shop.landpress.line.me/202612_McDonalds_McMuffin/",
         "source": "verified_2026-12-11",
         "status": "upcoming",
-        "days_until_start": 2
+        "days_until_start": 1
       },
       {
         "slug": "202701_7-11_coffee",
@@ -54,7 +54,7 @@
         "url": "https://gift-shop.landpress.line.me/202701_7-11_coffee/",
         "source": "verified_2026-12-11",
         "status": "upcoming",
-        "days_until_start": 7
+        "days_until_start": 6
       },
       {
         "slug": "202701_7-11_breakfast",
@@ -64,7 +64,7 @@
         "url": "https://gift-shop.landpress.line.me/202701_7-11_breakfast/",
         "source": "verified_2026-12-11",
         "status": "upcoming",
-        "days_until_start": 22
+        "days_until_start": 21
       }
     ],
     "gaps": [
@@ -82,7 +82,7 @@
       "url": "https://gift-shop.landpress.line.me/202612_McDonalds_McMuffin/",
       "source": "verified_2026-12-11",
       "status": "upcoming",
-      "days_until_start": 2
+      "days_until_start": 1
     },
     "eligibility_note": "新客資格以每期開始前從未成立任何訂單為準；買過任一期，後續各期即不符合新客資格。"
   },
@@ -108,11 +108,126 @@
       "campaign_slug": "202612_7-11_HotAmericano"
     }
   ],
-  "coupon": null,
+  "coupon": {
+    "title": "新客確幸：$151元限量優惠券",
+    "status": "ISSUING",
+    "discount_type": "FIXED",
+    "discount_amount": 151.0,
+    "discount_rate": null,
+    "min_order": 168,
+    "issued": 2,
+    "max_issue": 5000,
+    "remaining": 4998,
+    "limit_per_id": 1,
+    "issue_start": "2026-12-26 00:00",
+    "issue_end": "2026-12-26 12:29",
+    "valid_end": "2026-12-26 12:59",
+    "target_range_type": "COLLECTION",
+    "collection_id": 2580291,
+    "brand_id": null
+  },
   "coupon_products": {
-    "total": null,
-    "items": [],
-    "price_min": null,
-    "price_max": null
+    "total": 24,
+    "items": [
+      {
+        "id": 322560331,
+        "name": "【Uber Eats】168元抵用券好禮即享券(一次抵用券)",
+        "brand": "Uber/UberEats",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hkfPhqaEmNEltESukliZLHj1MODheYDBBBGkpdEkRFAwdaSZpLjMHLC8SPyUafSFUUTcpWiBNPwxAewhANX8HSQlZFg8VeiBANjQEWjRXFgsrYBJ6IQ",
+        "sale_price": 168,
+        "discount_price": 168,
+        "display_price": "$168",
+        "display_original": "$168",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322560331"
+      },
+      {
+        "id": 322515222,
+        "name": "感謝禮物【POYA寶雅】168元好禮即享券(一次抵用型)",
+        "brand": "寶雅POYA",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hH_SUTmKeF3BuLAsvqJ1oJz9xGwFdXRN4B1QKTUppGjkkXzhAW0kIFD8tNyUaRit5LkIISTsvMh8jFDtUOUo5czxuNiYkXQVQJQsIXTRzIgszQABDUww",
+        "sale_price": 168,
+        "discount_price": 168,
+        "display_price": "$168",
+        "display_original": "$168",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322515222"
+      },
+      {
+        "id": 322453218,
+        "name": "【雞湯大叔/雞湯桑/麵屋一燈/賴山嶼通用】168元好禮即享券(一次抵用型)",
+        "brand": "雞湯桑",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hGOxVQXB5GGBFLwRFa5FnNxRyFBF2XhxoLFcFXWFmFDYIWQxtLEoEBWQvFSkLHiRpBUEHWRAsPQ8IFzREEkk2YxdtOVNsXg1qeEsrcwAuLRsYQw9TeA8",
+        "sale_price": 168,
+        "discount_price": 168,
+        "display_price": "$168",
+        "display_original": "$168",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322453218"
+      },
+      {
+        "id": 322361627,
+        "name": "超級喜歡【COLD STONE】經典冰淇淋(小)+原味脆餅+冰淇淋爆米花好禮即享券(酷聖石)",
+        "brand": "酷聖石 COLD STONE",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hu5ZKET6mKhpnMjZHTAVVTTZvJmtUQy4SDko3J0MzJyk1AwUpLBc2IDl3Jl81AxYTJ1w1IzIxD3UqCgY-MFQEGTVwC0M6AhM6UxMNNz1sH2E6Xj0pWhI",
+        "sale_price": 220,
+        "discount_price": 168,
+        "display_price": "$168",
+        "display_original": "$220",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322361627"
+      },
+      {
+        "id": 321952142,
+        "name": "【POYA寶雅】168元好禮即享券(一次抵用型)",
+        "brand": "寶雅POYA",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hBbsGgjxIHU1OPg3LdDxiGh9jETx9TxlFJ0YAcGp7PCEIViZuKwAHdxd4FiEcSyFEDlACdBs9OCIDBjFpGVgzThxjE34-Vgh9cgMBYBRnKDYTUgp-cx4",
+        "sale_price": 168,
+        "discount_price": 168,
+        "display_price": "$168",
+        "display_original": "$168",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/321952142"
+      },
+      {
+        "id": 322451473,
+        "name": "【雞湯大叔/雞湯桑/麵屋一燈/賴山嶼通用】168元好禮即享券(一次抵用型)",
+        "brand": "雞湯大叔",
+        "image": "https://lcp-prod-obs.line-scdn.net/0h8Miz3ZPPZ2JUA3tHfewYNQdeaxNncmNqPXt6X3BGRQkecXNSCyR9XxZfUjcgc19GAy5JYjBFRgoSMkFSCDl9YXBKaicsd3BoLi1XWA0CaiQrdVtoMm1UdA",
+        "sale_price": 168,
+        "discount_price": 168,
+        "display_price": "$168",
+        "display_original": "$168",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322451473"
+      },
+      {
+        "id": 322560343,
+        "name": "【Uber】168元抵用券好禮即享券(一次抵用券)僅供搭乘使用",
+        "brand": "Uber/UberEats",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hE-1b5S7hGgIMGwR4o9RlVV9GFnM_ah4KZWMHPyheOFQlaQ8iMCIGAklTF25VKw4mWzY0AmhdO2pKKjwyUCEAAShSFEdWYjVXbT0FO1UbOEdRbSYIanUpFA",
+        "sale_price": 168,
+        "discount_price": 168,
+        "display_price": "$168",
+        "display_original": "$168",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322560343"
+      },
+      {
+        "id": 322560315,
+        "name": "[支持你的路線]【Uber】 168元抵用券好禮即享券(一次抵用券)僅供搭乘使用",
+        "brand": "Uber/UberEats",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hnodQmr2SMUBZKCJz3LZOFwh1PTFqWTVIMFAsfX1tPXMAHSRNDgUueiZjERYfWw1JGUYueQwrFC8UEB1kDk4fQwtwPyxxHB5dEhQCUwAtEwUERCZzZAg",
+        "sale_price": 168,
+        "discount_price": 168,
+        "display_price": "$168",
+        "display_original": "$168",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322560315"
+      }
+    ],
+    "price_min": 168,
+    "price_max": 168,
+    "filtered_total": 8
   }
 }
