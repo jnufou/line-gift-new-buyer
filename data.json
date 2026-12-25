@@ -1,10 +1,10 @@
 {
   "date": "2026-12-26",
-  "checked_at": "2026-12-26 03:00:40",
+  "checked_at": "2026-12-26 03:15:46",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
-    "checked_at": "2026-12-25 15:15:40",
+    "checked_at": "2026-12-26 03:15:46",
     "periods": [
       {
         "slug": "202612_family_icecream",
@@ -115,9 +115,9 @@
     "discount_amount": 151.0,
     "discount_rate": null,
     "min_order": 168,
-    "issued": 281,
+    "issued": 291,
     "max_issue": 5000,
-    "remaining": 4719,
+    "remaining": 4709,
     "limit_per_id": 1,
     "issue_start": "2026-12-26 00:00",
     "issue_end": "2026-12-26 12:29",
@@ -190,18 +190,6 @@
         "url": "https://giftshop-tw.line.me/products/321952142"
       },
       {
-        "id": 322451473,
-        "name": "【雞湯大叔/雞湯桑/麵屋一燈/賴山嶼通用】168元好禮即享券(一次抵用型)",
-        "brand": "雞湯大叔",
-        "image": "https://lcp-prod-obs.line-scdn.net/0h8Miz3ZPPZ2JUA3tHfewYNQdeaxNncmNqPXt6X3BGRQkecXNSCyR9XxZfUjcgc19GAy5JYjBFRgoSMkFSCDl9YXBKaicsd3BoLi1XWA0CaiQrdVtoMm1UdA",
-        "sale_price": 168,
-        "discount_price": 168,
-        "display_price": "$168",
-        "display_original": "$168",
-        "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/322451473"
-      },
-      {
         "id": 322560343,
         "name": "【Uber】168元抵用券好禮即享券(一次抵用券)僅供搭乘使用",
         "brand": "Uber/UberEats",
@@ -212,6 +200,18 @@
         "display_original": "$168",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322560343"
+      },
+      {
+        "id": 322451473,
+        "name": "【雞湯大叔/雞湯桑/麵屋一燈/賴山嶼通用】168元好禮即享券(一次抵用型)",
+        "brand": "雞湯大叔",
+        "image": "https://lcp-prod-obs.line-scdn.net/0h8Miz3ZPPZ2JUA3tHfewYNQdeaxNncmNqPXt6X3BGRQkecXNSCyR9XxZfUjcgc19GAy5JYjBFRgoSMkFSCDl9YXBKaicsd3BoLi1XWA0CaiQrdVtoMm1UdA",
+        "sale_price": 168,
+        "discount_price": 168,
+        "display_price": "$168",
+        "display_original": "$168",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322451473"
       },
       {
         "id": 322560315,
