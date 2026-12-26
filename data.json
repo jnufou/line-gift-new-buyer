@@ -1,18 +1,18 @@
 {
   "date": "2026-12-27",
-  "checked_at": "2026-12-27 00:16:30",
+  "checked_at": "2026-12-27 00:19:12",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
-    "checked_at": "2026-12-26 15:16:28",
+    "checked_at": "2026-12-27 00:19:12",
     "periods": [
       {
         "slug": "202612_family_icecream",
         "start": "2026-12-01",
         "end": "2026-12-04",
-        "name": "全家 Fami霜淇淋（口味不限）",
+        "name": "【全家】Fami霜淇淋(口味不限) 只要1元！",
         "url": "https://gift-shop.landpress.line.me/202612_family_icecream/",
-        "source": "verified_2026-12-11",
+        "source": "landpress",
         "status": "ended",
         "days_until_start": -26
       },
@@ -20,9 +20,9 @@
         "slug": "202612_7-11_breakfast",
         "start": "2026-12-05",
         "end": "2026-12-18",
-        "name": "7-ELEVEN 45元超值餐購物金",
+        "name": "【7-ELEVEN】超值組合45元超值餐購物金 只要1元！",
         "url": "https://gift-shop.landpress.line.me/202612_7-11_breakfast/",
-        "source": "verified_2026-12-11",
+        "source": "landpress",
         "status": "ended",
         "days_until_start": -22
       },
@@ -30,9 +30,9 @@
         "slug": "202612_7-11_HotAmericano",
         "start": "2026-12-19",
         "end": "2026-12-26",
-        "name": "7-ELEVEN CITY CAFE 熱美式咖啡（大）",
+        "name": "【7-ELEVEN】CITY CAFE 熱美式咖啡(大) 只要1元！",
         "url": "https://gift-shop.landpress.line.me/202612_7-11_HotAmericano/",
-        "source": "verified_2026-12-11",
+        "source": "landpress",
         "status": "ended",
         "days_until_start": -8
       },
@@ -40,9 +40,9 @@
         "slug": "202612_McDonalds_McMuffin",
         "start": "2026-12-27",
         "end": "2026-12-31",
-        "name": "麥當勞 豬肉滿福堡加蛋",
+        "name": "【麥當勞】豬肉滿福堡加蛋好禮即享券 只要1元！",
         "url": "https://gift-shop.landpress.line.me/202612_McDonalds_McMuffin/",
-        "source": "verified_2026-12-11",
+        "source": "landpress",
         "status": "current",
         "days_until_start": 0
       },
@@ -50,37 +50,31 @@
         "slug": "202701_7-11_coffee",
         "start": "2027-01-01",
         "end": "2027-01-10",
-        "name": "7-ELEVEN CITY CAFE 熱美式咖啡（大）",
+        "name": "【7-ELEVEN】CITY CAFE 熱美式咖啡(大) 只要1元！",
         "url": "https://gift-shop.landpress.line.me/202701_7-11_coffee/",
-        "source": "verified_2026-12-11",
+        "source": "landpress",
         "status": "upcoming",
         "days_until_start": 5
       },
       {
         "slug": "202701_7-11_breakfast",
-        "start": "2027-01-16",
-        "end": "2027-01-31",
-        "name": "7-ELEVEN 45元超值餐購物金",
-        "url": "https://gift-shop.landpress.line.me/202701_7-11_breakfast/",
-        "source": "verified_2026-12-11",
-        "status": "upcoming",
-        "days_until_start": 20
-      }
-    ],
-    "gaps": [
-      {
         "start": "2027-01-11",
         "end": "2027-01-15",
-        "note": "此空缺尚未找到官方活動頁，可能尚未發布或名稱不同"
+        "name": "【7-ELEVEN】超值組合45元超值餐購物金 只要1元！",
+        "url": "https://gift-shop.landpress.line.me/202701_7-11_breakfast/",
+        "source": "landpress",
+        "status": "upcoming",
+        "days_until_start": 15
       }
     ],
+    "gaps": [],
     "next_period": {
       "slug": "202701_7-11_coffee",
       "start": "2027-01-01",
       "end": "2027-01-10",
-      "name": "7-ELEVEN CITY CAFE 熱美式咖啡（大）",
+      "name": "【7-ELEVEN】CITY CAFE 熱美式咖啡(大) 只要1元！",
       "url": "https://gift-shop.landpress.line.me/202701_7-11_coffee/",
-      "source": "verified_2026-12-11",
+      "source": "landpress",
       "status": "upcoming",
       "days_until_start": 5
     },
@@ -98,13 +92,13 @@
       "display_original": "$58",
       "status": "SALE",
       "url": "https://giftshop-tw.line.me/products/322609983",
-      "stock": 2455,
+      "stock": 2445,
       "sale_start": "2026-12-01 00:00",
       "sale_end": "2026-12-31 23:59",
       "view_count": 366,
       "display_discounted_price": "$1",
       "total": 2500,
-      "sold": 45,
+      "sold": 55,
       "campaign_slug": "202612_McDonalds_McMuffin"
     }
   ],
@@ -115,9 +109,9 @@
     "discount_amount": 151.0,
     "discount_rate": null,
     "min_order": 168,
-    "issued": 154,
+    "issued": 161,
     "max_issue": 5000,
-    "remaining": 4846,
+    "remaining": 4839,
     "limit_per_id": 1,
     "issue_start": "2026-12-27 00:00",
     "issue_end": "2026-12-27 12:29",
