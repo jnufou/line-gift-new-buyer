@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "checked_at": "2026-12-27 03:00:48",
+  "checked_at": "2026-12-27 03:16:29",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
@@ -92,13 +92,13 @@
       "display_original": "$58",
       "status": "SALE",
       "url": "https://giftshop-tw.line.me/products/322609983",
-      "stock": 2176,
+      "stock": 2163,
       "sale_start": "2026-12-01 00:00",
       "sale_end": "2026-12-31 23:59",
       "view_count": 490,
       "display_discounted_price": "$1",
       "total": 2500,
-      "sold": 324,
+      "sold": 337,
       "campaign_slug": "202612_McDonalds_McMuffin"
     }
   ],
@@ -109,9 +109,9 @@
     "discount_amount": 151.0,
     "discount_rate": null,
     "min_order": 168,
-    "issued": 498,
+    "issued": 512,
     "max_issue": 5000,
-    "remaining": 4502,
+    "remaining": 4488,
     "limit_per_id": 1,
     "issue_start": "2026-12-27 00:00",
     "issue_end": "2026-12-27 12:29",
@@ -146,18 +146,6 @@
         "display_original": "$168",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322515222"
-      },
-      {
-        "id": 322453218,
-        "name": "【雞湯大叔/雞湯桑/麵屋一燈/賴山嶼通用】168元好禮即享券(一次抵用型)",
-        "brand": "雞湯桑",
-        "image": "https://lcp-prod-obs.line-scdn.net/0hGOxVQXB5GGBFLwRFa5FnNxRyFBF2XhxoLFcFXWFmFDYIWQxtLEoEBWQvFSkLHiRpBUEHWRAsPQ8IFzREEkk2YxdtOVNsXg1qeEsrcwAuLRsYQw9TeA8",
-        "sale_price": 168,
-        "discount_price": 168,
-        "display_price": "$168",
-        "display_original": "$168",
-        "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/322453218"
       },
       {
         "id": 322361627,
@@ -218,6 +206,18 @@
         "display_original": "$168",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322560315"
+      },
+      {
+        "id": 322453218,
+        "name": "【雞湯大叔/雞湯桑/麵屋一燈/賴山嶼通用】168元好禮即享券(一次抵用型)",
+        "brand": "雞湯桑",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hGOxVQXB5GGBFLwRFa5FnNxRyFBF2XhxoLFcFXWFmFDYIWQxtLEoEBWQvFSkLHiRpBUEHWRAsPQ8IFzREEkk2YxdtOVNsXg1qeEsrcwAuLRsYQw9TeA8",
+        "sale_price": 168,
+        "discount_price": 168,
+        "display_price": "$168",
+        "display_original": "$168",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322453218"
       }
     ],
     "price_min": 168,
