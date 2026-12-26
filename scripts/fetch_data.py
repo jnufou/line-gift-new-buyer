@@ -62,7 +62,7 @@ KNOWN_PERIODS = [
      "name": "麥當勞 豬肉滿福堡加蛋"},
     {"slug": "202701_7-11_coffee", "start": "2027-01-01", "end": "2027-01-10",
      "name": "7-ELEVEN CITY CAFE 熱美式咖啡（大）"},
-    {"slug": "202701_7-11_breakfast", "start": "2027-01-16", "end": "2027-01-31",
+    {"slug": "202701_7-11_breakfast", "start": "2027-01-11", "end": "2027-01-15",
      "name": "7-ELEVEN 45元超值餐購物金"},
 ]
 
@@ -180,7 +180,8 @@ def _strip_html(html):
     text = re.sub(r"<script.*?</script>", " ", html, flags=re.S)
     text = re.sub(r"<style.*?</style>", " ", text, flags=re.S)
     text = re.sub(r"<[^>]+>", " ", text)
-    return re.sub(r"\s+", " ", text)
+    import html as _html
+    return re.sub(r"\s+", " ", _html.unescape(text))
 
 
 def parse_landpress(slug, html):
@@ -411,8 +412,16 @@ def main():
         schedule = {"checked_at": now.strftime("%Y-%m-%d %H:%M:%S"), "periods": [],
                     "gaps": [], "next_period": None, "error": str(e)}
 
-    if not dollar:
-        dollar = dollar_from_campaign(schedule)
+    # API 欄位延遲時可能還掛上一期的 1 元商品（售完的熱美式售期到 12/31）：
+    # 商品的活動頁 slug 與當期檔期不符時，改用當期活動頁的 1 元商品。
+    _current = next((p for p in (schedule.get("periods") or [])
+                     if p.get("status") == "current"), None)
+    if not dollar or (_current and all(
+            d.get("campaign_slug") and d["campaign_slug"] != _current["slug"]
+            for d in dollar)):
+        _from_campaign = dollar_from_campaign(schedule)
+        if _from_campaign:
+            dollar = _from_campaign
 
     snapshot = {
         "date": now.strftime("%Y-%m-%d"),
