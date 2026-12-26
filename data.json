@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "checked_at": "2026-12-26 09:03:53",
+  "checked_at": "2026-12-26 09:15:57",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
@@ -115,9 +115,9 @@
     "discount_amount": 151.0,
     "discount_rate": null,
     "min_order": 168,
-    "issued": 451,
+    "issued": 466,
     "max_issue": 5000,
-    "remaining": 4549,
+    "remaining": 4534,
     "limit_per_id": 1,
     "issue_start": "2026-12-26 00:00",
     "issue_end": "2026-12-26 12:29",
