@@ -31,7 +31,7 @@ SCHEDULE_SLUGS = [
     "family_HotAmericano", "family_latte", "family_tea",
     "McDonalds_McMuffin", "McDonalds_breakfast", "McDonalds_coffee",
     "McDonalds_burger", "McDonalds_icecream", "McDonalds_fries",
-    "McDonalds_chicken",
+    "McDonalds_chicken", "McDonalds_FrenchFries", "McDonalds_Fries",
     "starbucks_coffee", "starbucks_latte", "starbucks_breakfast",
     "mos_burger", "mos_breakfast", "mos_coffee",
     "kfc_chicken", "kfc_burger", "kfc_breakfast", "kfc_eggtart",
