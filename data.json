@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "checked_at": "2026-12-28 03:00:41",
+  "checked_at": "2026-12-28 03:15:52",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
@@ -102,13 +102,13 @@
       "display_original": "$58",
       "status": "SALE",
       "url": "https://giftshop-tw.line.me/products/322609983",
-      "stock": 442,
+      "stock": 438,
       "sale_start": "2026-12-01 00:00",
       "sale_end": "2026-12-31 23:59",
       "view_count": 114248,
       "display_discounted_price": "$1",
       "total": 2500,
-      "sold": 2058,
+      "sold": 2062,
       "campaign_slug": "202612_McDonalds_McMuffin"
     }
   ],
@@ -119,9 +119,9 @@
     "discount_amount": 151.0,
     "discount_rate": null,
     "min_order": 168,
-    "issued": 596,
+    "issued": 605,
     "max_issue": 5000,
-    "remaining": 4404,
+    "remaining": 4395,
     "limit_per_id": 1,
     "issue_start": "2026-12-28 00:00",
     "issue_end": "2026-12-28 12:29",
@@ -133,18 +133,6 @@
   "coupon_products": {
     "total": 24,
     "items": [
-      {
-        "id": 322560331,
-        "name": "【Uber Eats】168元抵用券好禮即享券(一次抵用券)",
-        "brand": "Uber/UberEats",
-        "image": "https://lcp-prod-obs.line-scdn.net/0hkfPhqaEmNEltESukliZLHj1MODheYDBBBGkpdEkRFAwdaSZpLjMHLC8SPyUafSFUUTcpWiBNPwxAewhANX8HSQlZFg8VeiBANjQEWjRXFgsrYBJ6IQ",
-        "sale_price": 168,
-        "discount_price": 168,
-        "display_price": "$168",
-        "display_original": "$168",
-        "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/322560331"
-      },
       {
         "id": 322515222,
         "name": "感謝禮物【POYA寶雅】168元好禮即享券(一次抵用型)",
@@ -158,16 +146,16 @@
         "url": "https://giftshop-tw.line.me/products/322515222"
       },
       {
-        "id": 322361627,
-        "name": "超級喜歡【COLD STONE】經典冰淇淋(小)+原味脆餅+冰淇淋爆米花好禮即享券(酷聖石)",
-        "brand": "酷聖石 COLD STONE",
-        "image": "https://lcp-prod-obs.line-scdn.net/0hu5ZKET6mKhpnMjZHTAVVTTZvJmtUQy4SDko3J0MzJyk1AwUpLBc2IDl3Jl81AxYTJ1w1IzIxD3UqCgY-MFQEGTVwC0M6AhM6UxMNNz1sH2E6Xj0pWhI",
-        "sale_price": 220,
+        "id": 322560331,
+        "name": "【Uber Eats】168元抵用券好禮即享券(一次抵用券)",
+        "brand": "Uber/UberEats",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hkfPhqaEmNEltESukliZLHj1MODheYDBBBGkpdEkRFAwdaSZpLjMHLC8SPyUafSFUUTcpWiBNPwxAewhANX8HSQlZFg8VeiBANjQEWjRXFgsrYBJ6IQ",
+        "sale_price": 168,
         "discount_price": 168,
         "display_price": "$168",
-        "display_original": "$220",
+        "display_original": "$168",
         "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/322361627"
+        "url": "https://giftshop-tw.line.me/products/322560331"
       },
       {
         "id": 321952142,
@@ -180,6 +168,18 @@
         "display_original": "$168",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/321952142"
+      },
+      {
+        "id": 322361627,
+        "name": "超級喜歡【COLD STONE】經典冰淇淋(小)+原味脆餅+冰淇淋爆米花好禮即享券(酷聖石)",
+        "brand": "酷聖石 COLD STONE",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hu5ZKET6mKhpnMjZHTAVVTTZvJmtUQy4SDko3J0MzJyk1AwUpLBc2IDl3Jl81AxYTJ1w1IzIxD3UqCgY-MFQEGTVwC0M6AhM6UxMNNz1sH2E6Xj0pWhI",
+        "sale_price": 220,
+        "discount_price": 168,
+        "display_price": "$168",
+        "display_original": "$220",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322361627"
       },
       {
         "id": 322560343,
