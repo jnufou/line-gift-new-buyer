@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "checked_at": "2026-12-27 23:44:25",
+  "checked_at": "2026-12-27 23:45:46",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
@@ -92,13 +92,13 @@
       "display_original": "$58",
       "status": "SALE",
       "url": "https://giftshop-tw.line.me/products/322609983",
-      "stock": 616,
+      "stock": 615,
       "sale_start": "2026-12-01 00:00",
       "sale_end": "2026-12-31 23:59",
       "view_count": 490,
       "display_discounted_price": "$1",
       "total": 2500,
-      "sold": 1884,
+      "sold": 1885,
       "campaign_slug": "202612_McDonalds_McMuffin"
     }
   ],
