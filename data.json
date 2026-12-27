@@ -1,10 +1,10 @@
 {
   "date": "2026-12-28",
-  "checked_at": "2026-12-28 00:00:43",
+  "checked_at": "2026-12-28 00:13:37",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
-    "checked_at": "2026-12-27 12:30:53",
+    "checked_at": "2026-12-28 00:13:37",
     "periods": [
       {
         "slug": "202612_family_icecream",
@@ -65,6 +65,16 @@
         "source": "landpress",
         "status": "upcoming",
         "days_until_start": 14
+      },
+      {
+        "slug": "202701_McDonalds_FrenchFries",
+        "start": "2027-01-16",
+        "end": "2027-01-20",
+        "name": "【麥當勞】薯條(中)好禮即享券 只要1元！",
+        "url": "https://gift-shop.landpress.line.me/202701_McDonalds_FrenchFries/",
+        "source": "landpress",
+        "status": "upcoming",
+        "days_until_start": 19
       }
     ],
     "gaps": [],
@@ -92,13 +102,13 @@
       "display_original": "$58",
       "status": "SALE",
       "url": "https://giftshop-tw.line.me/products/322609983",
-      "stock": 610,
+      "stock": 602,
       "sale_start": "2026-12-01 00:00",
       "sale_end": "2026-12-31 23:59",
       "view_count": 490,
       "display_discounted_price": "$1",
       "total": 2500,
-      "sold": 1890,
+      "sold": 1898,
       "campaign_slug": "202612_McDonalds_McMuffin"
     }
   ],
@@ -109,9 +119,9 @@
     "discount_amount": 151.0,
     "discount_rate": null,
     "min_order": 168,
-    "issued": 5,
+    "issued": 93,
     "max_issue": 5000,
-    "remaining": 4995,
+    "remaining": 4907,
     "limit_per_id": 1,
     "issue_start": "2026-12-28 00:00",
     "issue_end": "2026-12-28 12:29",
