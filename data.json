@@ -1,10 +1,10 @@
 {
   "date": "2026-12-29",
-  "checked_at": "2026-12-29 00:00:53",
+  "checked_at": "2026-12-29 00:15:54",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
-    "checked_at": "2026-12-28 12:15:53",
+    "checked_at": "2026-12-29 00:15:54",
     "periods": [
       {
         "slug": "202612_family_icecream",
@@ -119,9 +119,9 @@
     "discount_amount": 151.0,
     "discount_rate": null,
     "min_order": 168,
-    "issued": 7,
+    "issued": 48,
     "max_issue": 5000,
-    "remaining": 4993,
+    "remaining": 4952,
     "limit_per_id": 1,
     "issue_start": "2026-12-29 00:00",
     "issue_end": "2026-12-29 12:29",
