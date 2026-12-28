@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "checked_at": "2026-12-29 03:00:42",
+  "checked_at": "2026-12-29 03:15:45",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
@@ -119,9 +119,9 @@
     "discount_amount": 151.0,
     "discount_rate": null,
     "min_order": 168,
-    "issued": 206,
+    "issued": 215,
     "max_issue": 5000,
-    "remaining": 4794,
+    "remaining": 4785,
     "limit_per_id": 1,
     "issue_start": "2026-12-29 00:00",
     "issue_end": "2026-12-29 12:29",
@@ -146,18 +146,6 @@
         "url": "https://giftshop-tw.line.me/products/322515222"
       },
       {
-        "id": 322560331,
-        "name": "【Uber Eats】168元抵用券好禮即享券(一次抵用券)",
-        "brand": "Uber/UberEats",
-        "image": "https://lcp-prod-obs.line-scdn.net/0hkfPhqaEmNEltESukliZLHj1MODheYDBBBGkpdEkRFAwdaSZpLjMHLC8SPyUafSFUUTcpWiBNPwxAewhANX8HSQlZFg8VeiBANjQEWjRXFgsrYBJ6IQ",
-        "sale_price": 168,
-        "discount_price": 168,
-        "display_price": "$168",
-        "display_original": "$168",
-        "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/322560331"
-      },
-      {
         "id": 321952142,
         "name": "【POYA寶雅】168元好禮即享券(一次抵用型)",
         "brand": "寶雅POYA",
@@ -168,6 +156,18 @@
         "display_original": "$168",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/321952142"
+      },
+      {
+        "id": 322560331,
+        "name": "【Uber Eats】168元抵用券好禮即享券(一次抵用券)",
+        "brand": "Uber/UberEats",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hkfPhqaEmNEltESukliZLHj1MODheYDBBBGkpdEkRFAwdaSZpLjMHLC8SPyUafSFUUTcpWiBNPwxAewhANX8HSQlZFg8VeiBANjQEWjRXFgsrYBJ6IQ",
+        "sale_price": 168,
+        "discount_price": 168,
+        "display_price": "$168",
+        "display_original": "$168",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322560331"
       },
       {
         "id": 322361627,
@@ -206,18 +206,6 @@
         "url": "https://giftshop-tw.line.me/products/322451473"
       },
       {
-        "id": 322560315,
-        "name": "[支持你的路線]【Uber】 168元抵用券好禮即享券(一次抵用券)僅供搭乘使用",
-        "brand": "Uber/UberEats",
-        "image": "https://lcp-prod-obs.line-scdn.net/0hnodQmr2SMUBZKCJz3LZOFwh1PTFqWTVIMFAsfX1tPXMAHSRNDgUueiZjERYfWw1JGUYueQwrFC8UEB1kDk4fQwtwPyxxHB5dEhQCUwAtEwUERCZzZAg",
-        "sale_price": 168,
-        "discount_price": 168,
-        "display_price": "$168",
-        "display_original": "$168",
-        "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/322560315"
-      },
-      {
         "id": 322453218,
         "name": "【雞湯大叔/雞湯桑/麵屋一燈/賴山嶼通用】168元好禮即享券(一次抵用型)",
         "brand": "雞湯桑",
@@ -228,6 +216,18 @@
         "display_original": "$168",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322453218"
+      },
+      {
+        "id": 322560315,
+        "name": "[支持你的路線]【Uber】 168元抵用券好禮即享券(一次抵用券)僅供搭乘使用",
+        "brand": "Uber/UberEats",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hnodQmr2SMUBZKCJz3LZOFwh1PTFqWTVIMFAsfX1tPXMAHSRNDgUueiZjERYfWw1JGUYueQwrFC8UEB1kDk4fQwtwPyxxHB5dEhQCUwAtEwUERCZzZAg",
+        "sale_price": 168,
+        "discount_price": 168,
+        "display_price": "$168",
+        "display_original": "$168",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322560315"
       }
     ],
     "price_min": 168,
