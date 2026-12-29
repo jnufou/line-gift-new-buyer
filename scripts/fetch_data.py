@@ -208,14 +208,19 @@ def parse_landpress(slug, html):
         except ValueError:
             return None
     name = None
-    tm = re.search(r"<title>(.*?)</title>", html, re.S)
+    tm = re.search(r"<title[^>]*>(.*?)</title>", html, re.S)
     if tm:
         title = re.sub(r"\s+", " ", tm.group(1)).strip()
         nm = re.search(r"送禮\s*(.+?)\s*只要1元", title)
-        name = nm.group(1).strip() if nm else title
+        name = nm.group(1).strip() if nm else None
     if not name:
         nm = re.search(r"活動指定商品\s*(.+?)\s*(?:\[新客限定|三、活動說明)", text)
         name = nm.group(1).strip() if nm else slug
+    # 售鑿後官方頁會在活動辦法前加售鑿公告，名稱只取商品名、截掉公告與辦法。
+    if "活動指定商品" in name:
+        name = name.split("活動指定商品")[-1].strip()
+    name = re.split(r"一、活動期間|三、活動說明", name)[0].strip()
+    name = re.sub(r"^.*?售[鑿罄]\)?\s*", "", name).strip() or slug
     return {"slug": slug, "start": start.isoformat(), "end": end.isoformat(),
             "name": name, "url": f"{LANDPRESS}/{slug}/", "source": "landpress"}
 
