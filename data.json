@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "checked_at": "2026-12-30 14:45:42",
+  "checked_at": "2026-12-30 15:00:41",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
@@ -112,11 +112,54 @@
       "source": "campaign_page"
     }
   ],
-  "coupon": null,
+  "coupon": {
+    "title": "12/30新客加碼：$194限量優惠券",
+    "status": "ISSUING",
+    "discount_type": "FIXED",
+    "discount_amount": 194.0,
+    "discount_rate": null,
+    "min_order": 275,
+    "issued": 1,
+    "max_issue": 5000,
+    "remaining": 4999,
+    "limit_per_id": 1,
+    "issue_start": "2026-12-30 15:00",
+    "issue_end": "2026-12-30 23:29",
+    "valid_end": "2026-12-30 23:59",
+    "target_range_type": "COLLECTION",
+    "collection_id": 2580354,
+    "brand_id": null
+  },
   "coupon_products": {
-    "total": null,
-    "items": [],
-    "price_min": null,
-    "price_max": null
+    "total": 16,
+    "items": [
+      {
+        "id": 322615162,
+        "name": "超級感謝你【COLD STONE】經典冰淇淋(大)x2+原味脆餅x2好禮即享券(酷聖石，雙人組合買一送一)",
+        "brand": "酷聖石 COLD STONE",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hwKkWTqqdKGRWLjUOF7NXMwdzJBVlXyxsP1Y1WXJnCR8cXz9bCg4ZdwAuHlYfVhRtFkA3XQMtDQsbFgRAAUgGZwRrJCIMWT1HMww3SRMuCiELQj9Xaw4",
+        "sale_price": 550,
+        "discount_price": 275,
+        "display_price": "$275",
+        "display_original": "$550",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322615162"
+      },
+      {
+        "id": 322594972,
+        "name": "辛苦你了【COLD STONE】經典冰淇淋(大)x2+原味脆餅x2好禮即享券(酷聖石，雙人組合買一送一)",
+        "brand": "酷聖石 COLD STONE",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hI-OZXg6PFgJyIwtoM9VpVSN-GnNBUhIKG1sLP1YjNlRWWjofNQEMDSxmNEQGUyoLMk0JOycgM20_GzomJUU4ASBmGkQoVAEfKRoKLyhiI3kvTwExTwM",
+        "sale_price": 550,
+        "discount_price": 275,
+        "display_price": "$275",
+        "display_original": "$550",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322594972"
+      }
+    ],
+    "price_min": 275,
+    "price_max": 275,
+    "filtered_total": 2
   }
 }
