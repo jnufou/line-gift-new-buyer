@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "checked_at": "2026-12-31 03:00:44",
+  "checked_at": "2026-12-31 03:15:55",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
@@ -119,9 +119,9 @@
     "discount_amount": 151.0,
     "discount_rate": null,
     "min_order": 168,
-    "issued": 149,
+    "issued": 151,
     "max_issue": 5000,
-    "remaining": 4851,
+    "remaining": 4849,
     "limit_per_id": 1,
     "issue_start": "2026-12-31 00:00",
     "issue_end": "2026-12-31 12:29",
@@ -133,18 +133,6 @@
   "coupon_products": {
     "total": 24,
     "items": [
-      {
-        "id": 322515222,
-        "name": "感謝禮物【POYA寶雅】168元好禮即享券(一次抵用型)",
-        "brand": "寶雅POYA",
-        "image": "https://lcp-prod-obs.line-scdn.net/0hH_SUTmKeF3BuLAsvqJ1oJz9xGwFdXRN4B1QKTUppGjkkXzhAW0kIFD8tNyUaRit5LkIISTsvMh8jFDtUOUo5czxuNiYkXQVQJQsIXTRzIgszQABDUww",
-        "sale_price": 168,
-        "discount_price": 168,
-        "display_price": "$168",
-        "display_original": "$168",
-        "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/322515222"
-      },
       {
         "id": 321952142,
         "name": "【POYA寶雅】168元好禮即享券(一次抵用型)",
@@ -168,6 +156,18 @@
         "display_original": "$168",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322560331"
+      },
+      {
+        "id": 322515222,
+        "name": "感謝禮物【POYA寶雅】168元好禮即享券(一次抵用型)",
+        "brand": "寶雅POYA",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hH_SUTmKeF3BuLAsvqJ1oJz9xGwFdXRN4B1QKTUppGjkkXzhAW0kIFD8tNyUaRit5LkIISTsvMh8jFDtUOUo5czxuNiYkXQVQJQsIXTRzIgszQABDUww",
+        "sale_price": 168,
+        "discount_price": 168,
+        "display_price": "$168",
+        "display_original": "$168",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322515222"
       },
       {
         "id": 322361627,
@@ -194,18 +194,6 @@
         "url": "https://giftshop-tw.line.me/products/322560343"
       },
       {
-        "id": 322451473,
-        "name": "【雞湯大叔/雞湯桑/麵屋一燈/賴山嶼通用】168元好禮即享券(一次抵用型)",
-        "brand": "雞湯大叔",
-        "image": "https://lcp-prod-obs.line-scdn.net/0h8Miz3ZPPZ2JUA3tHfewYNQdeaxNncmNqPXt6X3BGRQkecXNSCyR9XxZfUjcgc19GAy5JYjBFRgoSMkFSCDl9YXBKaicsd3BoLi1XWA0CaiQrdVtoMm1UdA",
-        "sale_price": 168,
-        "discount_price": 168,
-        "display_price": "$168",
-        "display_original": "$168",
-        "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/322451473"
-      },
-      {
         "id": 322453218,
         "name": "【雞湯大叔/雞湯桑/麵屋一燈/賴山嶼通用】168元好禮即享券(一次抵用型)",
         "brand": "雞湯桑",
@@ -228,6 +216,18 @@
         "display_original": "$168",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322560315"
+      },
+      {
+        "id": 322451473,
+        "name": "【雞湯大叔/雞湯桑/麵屋一燈/賴山嶼通用】168元好禮即享券(一次抵用型)",
+        "brand": "雞湯大叔",
+        "image": "https://lcp-prod-obs.line-scdn.net/0h8Miz3ZPPZ2JUA3tHfewYNQdeaxNncmNqPXt6X3BGRQkecXNSCyR9XxZfUjcgc19GAy5JYjBFRgoSMkFSCDl9YXBKaicsd3BoLi1XWA0CaiQrdVtoMm1UdA",
+        "sale_price": 168,
+        "discount_price": 168,
+        "display_price": "$168",
+        "display_original": "$168",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322451473"
       }
     ],
     "price_min": 168,
