@@ -1,51 +1,11 @@
 {
   "date": "2027-01-01",
-  "checked_at": "2027-01-01 00:45:44",
+  "checked_at": "2027-01-01 01:00:41",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
-    "checked_at": "2026-12-31 13:00:40",
+    "checked_at": "2027-01-01 01:00:41",
     "periods": [
-      {
-        "slug": "202612_family_icecream",
-        "start": "2026-12-01",
-        "end": "2026-12-04",
-        "name": "全家 Fami霜淇淋(口味不限)",
-        "url": "https://gift-shop.landpress.line.me/202612_family_icecream/",
-        "source": "landpress",
-        "status": "ended",
-        "days_until_start": -31
-      },
-      {
-        "slug": "202612_7-11_breakfast",
-        "start": "2026-12-05",
-        "end": "2026-12-18",
-        "name": "7-ELEVEN 45元超值餐購物金",
-        "url": "https://gift-shop.landpress.line.me/202612_7-11_breakfast/",
-        "source": "landpress",
-        "status": "ended",
-        "days_until_start": -27
-      },
-      {
-        "slug": "202612_7-11_HotAmericano",
-        "start": "2026-12-19",
-        "end": "2026-12-26",
-        "name": "7-ELEVEN CITY CAFE 熱美式咖啡(大)",
-        "url": "https://gift-shop.landpress.line.me/202612_7-11_HotAmericano/",
-        "source": "landpress",
-        "status": "ended",
-        "days_until_start": -13
-      },
-      {
-        "slug": "202612_McDonalds_McMuffin",
-        "start": "2026-12-27",
-        "end": "2026-12-31",
-        "name": "麥當勞 豬肉滿福堡加蛋",
-        "url": "https://gift-shop.landpress.line.me/202612_McDonalds_McMuffin/",
-        "source": "landpress",
-        "status": "ended",
-        "days_until_start": -5
-      },
       {
         "slug": "202701_7-11_coffee",
         "start": "2027-01-01",
@@ -102,13 +62,13 @@
       "display_original": "$45",
       "status": "SALE",
       "url": "https://giftshop-tw.line.me/products/322635400",
-      "stock": 5457,
+      "stock": 5434,
       "sale_start": "2027-01-01 00:00",
       "sale_end": "2027-01-31 23:59",
       "view_count": 175,
       "display_discounted_price": "$1",
       "total": 5500,
-      "sold": 43,
+      "sold": 66,
       "campaign_slug": "202701_7-11_coffee"
     }
   ],
@@ -119,9 +79,9 @@
     "discount_amount": 90.0,
     "discount_rate": null,
     "min_order": 100,
-    "issued": 180,
+    "issued": 229,
     "max_issue": 20000,
-    "remaining": 19820,
+    "remaining": 19771,
     "limit_per_id": 1,
     "issue_start": "2027-01-01 00:00",
     "issue_end": "2027-01-04 21:59",
