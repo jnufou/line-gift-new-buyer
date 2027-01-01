@@ -1,6 +1,6 @@
 {
-  "date": "2027-01-01",
-  "checked_at": "2027-01-01 23:45:43",
+  "date": "2027-01-02",
+  "checked_at": "2027-01-02 00:00:20",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
@@ -14,7 +14,7 @@
         "url": "https://gift-shop.landpress.line.me/202701_7-11_coffee/",
         "source": "landpress",
         "status": "current",
-        "days_until_start": 0
+        "days_until_start": -1
       },
       {
         "slug": "202701_7-11_breakfast",
@@ -24,7 +24,7 @@
         "url": "https://gift-shop.landpress.line.me/202701_7-11_breakfast/",
         "source": "landpress",
         "status": "upcoming",
-        "days_until_start": 10
+        "days_until_start": 9
       },
       {
         "slug": "202701_McDonalds_FrenchFries",
@@ -34,7 +34,7 @@
         "url": "https://gift-shop.landpress.line.me/202701_McDonalds_FrenchFries/",
         "source": "landpress",
         "status": "upcoming",
-        "days_until_start": 15
+        "days_until_start": 14
       }
     ],
     "gaps": [],
@@ -46,7 +46,7 @@
       "url": "https://gift-shop.landpress.line.me/202701_7-11_breakfast/",
       "source": "landpress",
       "status": "upcoming",
-      "days_until_start": 10
+      "days_until_start": 9
     },
     "eligibility_note": "新客資格以每期開始前從未成立任何訂單為準；買過任一期，後續各期即不符合新客資格。"
   },
@@ -62,13 +62,13 @@
       "display_original": "$45",
       "status": "SALE",
       "url": "https://giftshop-tw.line.me/products/322635400",
-      "stock": 4195,
+      "stock": 4177,
       "sale_start": "2027-01-01 00:00",
       "sale_end": "2027-01-31 23:59",
       "view_count": 259,
       "display_discounted_price": "$1",
       "total": 5500,
-      "sold": 1305,
+      "sold": 1323,
       "campaign_slug": "202701_7-11_coffee"
     }
   ],
@@ -79,9 +79,9 @@
     "discount_amount": 90.0,
     "discount_rate": null,
     "min_order": 100,
-    "issued": 3845,
+    "issued": 3932,
     "max_issue": 20000,
-    "remaining": 16155,
+    "remaining": 16068,
     "limit_per_id": 1,
     "issue_start": "2027-01-01 00:00",
     "issue_end": "2027-01-04 21:59",
@@ -91,7 +91,7 @@
     "brand_id": null
   },
   "coupon_products": {
-    "total": 828,
+    "total": 827,
     "items": [
       {
         "id": 322619712,
