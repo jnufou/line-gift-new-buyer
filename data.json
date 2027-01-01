@@ -1,6 +1,6 @@
 {
   "date": "2027-01-02",
-  "checked_at": "2027-01-02 03:00:44",
+  "checked_at": "2027-01-02 03:15:46",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
@@ -79,9 +79,9 @@
     "discount_amount": 90.0,
     "discount_rate": null,
     "min_order": 100,
-    "issued": 4520,
+    "issued": 4533,
     "max_issue": 20000,
-    "remaining": 15480,
+    "remaining": 15467,
     "limit_per_id": 1,
     "issue_start": "2027-01-01 00:00",
     "issue_end": "2027-01-04 21:59",
@@ -130,18 +130,6 @@
         "url": "https://giftshop-tw.line.me/products/322187154"
       },
       {
-        "id": 322181205,
-        "name": "【迷客夏】100元迷粉飲料喜客券",
-        "brand": "迷客夏",
-        "image": "https://lcp-prod-obs.line-scdn.net/0hK4KcsK9JFBt2GgtgT2ZrTCdHGGpFaxATH2IJJlJRGU4CaS84HyckGChANncgcSgSNnQLIiMZMXQ7Ijg_IXw6GCRbH3QzKQASPT0nCDAZNl4rdgMoSzo",
-        "sale_price": 100,
-        "discount_price": 100,
-        "display_price": "$100",
-        "display_original": "$100",
-        "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/322181205"
-      },
-      {
         "id": 321669253,
         "name": "【萬家福/樂家康】100元好禮即享券(本券無法存入錢包中使用)(一次抵用型)",
         "brand": "萬家福/樂家康",
@@ -154,6 +142,18 @@
         "url": "https://giftshop-tw.line.me/products/321669253"
       },
       {
+        "id": 322181205,
+        "name": "【迷客夏】100元迷粉飲料喜客券",
+        "brand": "迷客夏",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hK4KcsK9JFBt2GgtgT2ZrTCdHGGpFaxATH2IJJlJRGU4CaS84HyckGChANncgcSgSNnQLIiMZMXQ7Ijg_IXw6GCRbH3QzKQASPT0nCDAZNl4rdgMoSzo",
+        "sale_price": 100,
+        "discount_price": 100,
+        "display_price": "$100",
+        "display_original": "$100",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322181205"
+      },
+      {
         "id": 322176107,
         "name": "【統一集團通用】100元 7-ELEVEN數位商品禮券 喜客券(輸入序號後．可分次使用)",
         "brand": "統一集團通用禮券",
@@ -164,6 +164,18 @@
         "display_original": "$100",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322176107"
+      },
+      {
+        "id": 321392436,
+        "name": "【foodpanda】100元優惠碼好禮即享券(輸入序號後即可取得foodpanda優惠碼) (一次抵用券)",
+        "brand": "foodpanda",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hNHT2XdtmEWdpSwKTvsNuMDkWHRZaOhVvADMMWkwVHVU_MwNHLWsMZw5JMFQsJwR6VW0MdCQXGiJEIS1uMSUiZzAAMD4vJT5UKnYiAjgNMyUvOjdUJQ",
+        "sale_price": 100,
+        "discount_price": 100,
+        "display_price": "$100",
+        "display_original": "$100",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/321392436"
       },
       {
         "id": 322560324,
@@ -188,18 +200,6 @@
         "display_original": "$100",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322560327"
-      },
-      {
-        "id": 321392436,
-        "name": "【foodpanda】100元優惠碼好禮即享券(輸入序號後即可取得foodpanda優惠碼) (一次抵用券)",
-        "brand": "foodpanda",
-        "image": "https://lcp-prod-obs.line-scdn.net/0hNHT2XdtmEWdpSwKTvsNuMDkWHRZaOhVvADMMWkwVHVU_MwNHLWsMZw5JMFQsJwR6VW0MdCQXGiJEIS1uMSUiZzAAMD4vJT5UKnYiAjgNMyUvOjdUJQ",
-        "sale_price": 100,
-        "discount_price": 100,
-        "display_price": "$100",
-        "display_original": "$100",
-        "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/321392436"
       },
       {
         "id": 322165017,
@@ -238,6 +238,18 @@
         "url": "https://giftshop-tw.line.me/products/321867404"
       },
       {
+        "id": 322164744,
+        "name": "【HOLA和樂家居】特力集團 100元喜客券",
+        "brand": "HOLA和樂家居",
+        "image": "https://lcp-prod-obs.line-scdn.net/0h9chfr1FOZkxVH3ZYwYYZGwRCaj1mbmJEPGd7cXEdRhUQZ15sNCdXTwdZaAUEaVpFFXF5dQAcQyMYJ0poAnlITwdFagULLHRFCXtCYQwaUzcIc3F_aD8",
+        "sale_price": 100,
+        "discount_price": 100,
+        "display_price": "$100",
+        "display_original": "$100",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322164744"
+      },
+      {
         "id": 322165009,
         "name": "[生日禮物]【爭鮮餐飲】祝福心意 100元喜客券",
         "brand": "爭鮮迴轉壽司",
@@ -248,18 +260,6 @@
         "display_original": "$100",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322165009"
-      },
-      {
-        "id": 322094845,
-        "name": "【yoxi】 100元搭車金 喜客券",
-        "brand": "yoxi",
-        "image": "https://lcp-prod-obs.line-scdn.net/0hynCboNnqJkF-GzMoXGhZFi1GKjBNaiJJF2M7fFpeBwQjKDMUPnw7fA0fKjoGdDFPKTYIQRpdByk4KgBxQyE8QlpSBzo0dTJuNTg7Ug1SKgQjbRpLGHUWVw",
-        "sale_price": 100,
-        "discount_price": 100,
-        "display_price": "$100",
-        "display_original": "$100",
-        "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/322094845"
       },
       {
         "id": 321740003,
@@ -274,6 +274,30 @@
         "url": "https://giftshop-tw.line.me/products/321740003"
       },
       {
+        "id": 322524228,
+        "name": "【抿茶】100元飲料喜客券",
+        "brand": "抿茶",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hDOU5hr1sG2BoTAct2YhkNzsRFxFbPR9oATQGXUwJOiYmIQ81Dig8TT4MOiU1eDR-P2E1YAwKOggufT1QNHYBY0wFFiU9Og9pM3cGWh8HOgwXOidqDiIodg",
+        "sale_price": 100,
+        "discount_price": 100,
+        "display_price": "$100",
+        "display_original": "$100",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322524228"
+      },
+      {
+        "id": 322164918,
+        "name": "【一之軒】購物金100元 喜客券",
+        "brand": "一之軒",
+        "image": "https://lcp-prod-obs.line-scdn.net/0h2Z9Xqdr7bXUEIX1h2kYSIld8YQQ3UGl9bVlwSCBkTBlwTHlVZRhxZSlhWCBBFEJrUwxDdWBnTB1CEEtFWBt3diBoWDxaWXloTEdydkFqTA5ZV1F_Yk9eYw",
+        "sale_price": 100,
+        "discount_price": 100,
+        "display_price": "$100",
+        "display_original": "$100",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322164918"
+      },
+      {
         "id": 322586173,
         "name": "【速邁樂Smile】汽油100元加油金 喜客券",
         "brand": "速邁樂",
@@ -286,18 +310,6 @@
         "url": "https://giftshop-tw.line.me/products/322586173"
       },
       {
-        "id": 322164957,
-        "name": "【丁丁藥局】100元 喜客券",
-        "brand": "丁丁藥局",
-        "image": "https://lcp-prod-obs.line-scdn.net/0hAovqOo2pHkBLCA_bPIBhFxhVEjF4eRpIInADfW9NPBYvOCVwJWouUxYMKDs8cAx0HCUwQC9OPygNOThwFzIEQ29BK3IVfDFJBDcteRIIPwY0fiJKLWYtVg",
-        "sale_price": 100,
-        "discount_price": 100,
-        "display_price": "$100",
-        "display_original": "$100",
-        "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/322164957"
-      },
-      {
         "id": 322580957,
         "name": "【山焙】100元飲品喜客券",
         "brand": "山焙",
@@ -308,18 +320,6 @@
         "display_original": "$100",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322580957"
-      },
-      {
-        "id": 322524228,
-        "name": "【抿茶】100元飲料喜客券",
-        "brand": "抿茶",
-        "image": "https://lcp-prod-obs.line-scdn.net/0hDOU5hr1sG2BoTAct2YhkNzsRFxFbPR9oATQGXUwJOiYmIQ81Dig8TT4MOiU1eDR-P2E1YAwKOggufT1QNHYBY0wFFiU9Og9pM3cGWh8HOgwXOidqDiIodg",
-        "sale_price": 100,
-        "discount_price": 100,
-        "display_price": "$100",
-        "display_original": "$100",
-        "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/322524228"
       },
       {
         "id": 322415633,
@@ -394,16 +394,16 @@
         "url": "https://giftshop-tw.line.me/products/322164973"
       },
       {
-        "id": 322164918,
-        "name": "【一之軒】購物金100元 喜客券",
-        "brand": "一之軒",
-        "image": "https://lcp-prod-obs.line-scdn.net/0h2Z9Xqdr7bXUEIX1h2kYSIld8YQQ3UGl9bVlwSCBkTBlwTHlVZRhxZSlhWCBBFEJrUwxDdWBnTB1CEEtFWBt3diBoWDxaWXloTEdydkFqTA5ZV1F_Yk9eYw",
+        "id": 322164957,
+        "name": "【丁丁藥局】100元 喜客券",
+        "brand": "丁丁藥局",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hAovqOo2pHkBLCA_bPIBhFxhVEjF4eRpIInADfW9NPBYvOCVwJWouUxYMKDs8cAx0HCUwQC9OPygNOThwFzIEQ29BK3IVfDFJBDcteRIIPwY0fiJKLWYtVg",
         "sale_price": 100,
         "discount_price": 100,
         "display_price": "$100",
         "display_original": "$100",
         "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/322164918"
+        "url": "https://giftshop-tw.line.me/products/322164957"
       },
       {
         "id": 322164750,
@@ -416,18 +416,6 @@
         "display_original": "$100",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322164750"
-      },
-      {
-        "id": 322164744,
-        "name": "【HOLA和樂家居】特力集團 100元喜客券",
-        "brand": "HOLA和樂家居",
-        "image": "https://lcp-prod-obs.line-scdn.net/0h9chfr1FOZkxVH3ZYwYYZGwRCaj1mbmJEPGd7cXEdRhUQZ15sNCdXTwdZaAUEaVpFFXF5dQAcQyMYJ0poAnlITwdFagULLHRFCXtCYQwaUzcIc3F_aD8",
-        "sale_price": 100,
-        "discount_price": 100,
-        "display_price": "$100",
-        "display_original": "$100",
-        "status": "SALE",
-        "url": "https://giftshop-tw.line.me/products/322164744"
       },
       {
         "id": 322164738,
@@ -452,6 +440,18 @@
         "display_original": "$100",
         "status": "SALE",
         "url": "https://giftshop-tw.line.me/products/322130455"
+      },
+      {
+        "id": 322094845,
+        "name": "【yoxi】 100元搭車金 喜客券",
+        "brand": "yoxi",
+        "image": "https://lcp-prod-obs.line-scdn.net/0hynCboNnqJkF-GzMoXGhZFi1GKjBNaiJJF2M7fFpeBwQjKDMUPnw7fA0fKjoGdDFPKTYIQRpdByk4KgBxQyE8QlpSBzo0dTJuNTg7Ug1SKgQjbRpLGHUWVw",
+        "sale_price": 100,
+        "discount_price": 100,
+        "display_price": "$100",
+        "display_original": "$100",
+        "status": "SALE",
+        "url": "https://giftshop-tw.line.me/products/322094845"
       }
     ],
     "price_min": 100,
