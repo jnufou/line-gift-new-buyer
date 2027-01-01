@@ -1,10 +1,10 @@
 {
   "date": "2027-01-02",
-  "checked_at": "2027-01-02 01:00:43",
+  "checked_at": "2027-01-02 01:15:43",
   "timezone": "Asia/Taipei",
   "promotion_url": "https://giftshop-tw.line.me/promotion/new-buyer",
   "schedule": {
-    "checked_at": "2027-01-01 13:00:45",
+    "checked_at": "2027-01-02 01:15:43",
     "periods": [
       {
         "slug": "202701_7-11_coffee",
@@ -65,7 +65,7 @@
       "stock": 4166,
       "sale_start": "2027-01-01 00:00",
       "sale_end": "2027-01-31 23:59",
-      "view_count": 259,
+      "view_count": 81879,
       "display_discounted_price": "$1",
       "total": 5500,
       "sold": 1334,
@@ -79,9 +79,9 @@
     "discount_amount": 90.0,
     "discount_rate": null,
     "min_order": 100,
-    "issued": 4260,
+    "issued": 4313,
     "max_issue": 20000,
-    "remaining": 15740,
+    "remaining": 15687,
     "limit_per_id": 1,
     "issue_start": "2027-01-01 00:00",
     "issue_end": "2027-01-04 21:59",
